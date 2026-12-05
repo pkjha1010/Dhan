@@ -1,0 +1,1521 @@
+stock,strategy,date,level,reason
+ADANIPOWER,GAPS,2026-03-09,134.41,level not touched in the entry window
+ADANIPOWER,GAPL,2026-03-12,141.5,no option candles
+ADANIPOWER,GAPL,2026-03-20,157.44,level not touched in the entry window
+ADANIPOWER,GAPS,2026-03-23,150.15,touched before 09:30
+ADANIPOWER,GAPL,2026-05-19,225.7,level not touched in the entry window
+ADANIPOWER,GAPL,2026-06-16,223.89,level not touched in the entry window
+ADANIPOWER,GAPL,2026-07-14,220.6,level not touched in the entry window
+ADANIPOWER,GAPL,2026-07-21,222.2,level not touched in the entry window
+360ONE,GAPS,2026-02-19,1093.9,no neighbouring strike (strike step unknown)
+360ONE,GAPS,2026-03-09,1039.3,touched before 09:30
+360ONE,GAPS,2026-03-12,1022.4,touched before 09:30
+360ONE,GAPS,2026-03-23,1036.0,touched before 09:30
+360ONE,GAPL,2026-04-08,982.7,level not touched in the entry window
+360ONE,GAPL,2026-07-29,1136.9,level not touched in the entry window
+360ONE,GAPL,2026-08-07,1194.7,level not touched in the entry window
+360ONE,GAPL,2026-08-10,1194.7,level not touched in the entry window
+ADANIENT,GAPS,2026-02-27,2162.2,level not touched in the entry window
+ADANIENT,GAPL,2026-03-12,2030.0,level not touched in the entry window
+ADANIENT,GAPL,2026-04-06,1870.0,level not touched in the entry window
+ADANIENT,GAPL,2026-04-10,2099.0,level not touched in the entry window
+ADANIENT,GAPL,2026-04-13,2099.0,level not touched in the entry window
+ADANIENT,GAPL,2026-05-21,2774.5,level not touched in the entry window
+ADANIENT,GAPL,2026-05-25,2774.5,no ATM candle at the entry
+ADANIENT,GAPS,2026-06-10,2955.1,touched before 09:30
+ADANIENT,GAPL,2026-08-14,3062.0,level not touched in the entry window
+ADANIENT,GAPL,2026-08-17,3062.0,level not touched in the entry window
+ALKEM,GAPL,2026-02-09,5747.0,level not touched in the entry window
+ALKEM,GAPS,2026-03-09,5432.0,no usable option candles for the OTM strikes
+ALKEM,GAPL,2026-04-01,5464.0,level not touched in the entry window
+ALKEM,GAPL,2026-04-17,5599.0,level not touched in the entry window
+ALKEM,GAPL,2026-05-19,5629.5,level not touched in the entry window
+ALKEM,GAPL,2026-05-27,5485.0,level not touched in the entry window
+ALKEM,GAPL,2026-06-30,5490.0,level not touched in the entry window
+ASIANPAINT,GAPS,2026-03-09,2216.3,touched before 09:30
+ASIANPAINT,GAPS,2026-03-23,2180.6,touched before 09:30
+ASIANPAINT,GAPL,2026-03-24,2224.5,level not touched in the entry window
+ASIANPAINT,GAPS,2026-04-02,2151.0,touched before 09:30
+ASIANPAINT,GAPS,2026-04-07,2142.4,level not touched in the entry window
+ASIANPAINT,GAPL,2026-04-10,2336.9,level not touched in the entry window
+ASIANPAINT,GAPL,2026-05-27,2684.1,level not touched in the entry window
+ASIANPAINT,GAPL,2026-06-16,2753.0,level not touched in the entry window
+ASIANPAINT,GAPS,2026-07-13,2653.3,touched before 09:30
+ATHERENERG,GAPS,2026-03-23,735.65,no option candles
+ATHERENERG,GAPL,2026-03-25,795.9,level not touched in the entry window
+ATHERENERG,GAPL,2026-03-27,795.9,level not touched in the entry window
+ATHERENERG,GAPL,2026-04-06,783.85,level not touched in the entry window
+ATHERENERG,GAPS,2026-04-07,745.0,level not touched in the entry window
+ATHERENERG,GAPL,2026-04-20,887.0,level not touched in the entry window
+ATHERENERG,GAPL,2026-05-05,954.9,no option candles
+ATHERENERG,GAPL,2026-06-03,1003.9,level not touched in the entry window
+ATHERENERG,GAPL,2026-07-20,1318.9,no option candles
+ATHERENERG,GAPL,2026-08-07,1479.5,no option candles
+ADANIGREEN,GAPL,2026-02-11,996.25,level not touched in the entry window
+ADANIGREEN,GAPS,2026-03-06,867.0,level not touched in the entry window
+ADANIGREEN,GAPL,2026-03-12,878.95,level not touched in the entry window
+ADANIGREEN,GAPS,2026-03-23,850.6,touched before 09:30
+ADANIGREEN,GAPS,2026-06-10,1480.0,level not touched in the entry window
+ADANIGREEN,GAPL,2026-06-16,1493.0,level not touched in the entry window
+ADANIGREEN,GAPL,2026-06-18,1512.1,level not touched in the entry window
+ADANIGREEN,GAPS,2026-07-29,1352.0,level not touched in the entry window
+ADANIGREEN,GAPS,2026-07-30,1352.0,touched before 09:30
+BAJAJHLDNG,GAPL,2026-02-05,11035.0,not in the Dhan stock-option list
+BAJAJHLDNG,GAPS,2026-03-09,10485.0,not in the Dhan stock-option list
+BAJAJHLDNG,GAPS,2026-04-02,8712.0,not in the Dhan stock-option list
+BAJAJHLDNG,GAPL,2026-04-10,10100.5,not in the Dhan stock-option list
+BAJAJHLDNG,GAPL,2026-05-04,10470.0,not in the Dhan stock-option list
+BAJAJHLDNG,GAPL,2026-05-08,10799.0,not in the Dhan stock-option list
+BAJAJHLDNG,GAPS,2026-06-11,9816.0,not in the Dhan stock-option list
+BAJAJHLDNG,GAPS,2026-07-13,10276.0,not in the Dhan stock-option list
+BAJAJHLDNG,GAPS,2026-07-16,10459.0,not in the Dhan stock-option list
+ABB,GAPS,2026-04-02,5911.0,level not touched in the entry window
+ADANIENSOL,GAPL,2026-03-12,1022.5,level not touched in the entry window
+ADANIENSOL,GAPL,2026-03-13,1022.5,no usable option candles for the OTM strikes
+ADANIENSOL,GAPS,2026-03-23,999.1,touched before 09:30
+ADANIENSOL,GAPL,2026-04-06,982.45,level not touched in the entry window
+ADANIENSOL,GAPS,2026-06-10,1535.1,touched before 09:30
+ADANIENSOL,GAPL,2026-06-18,1534.8,level not touched in the entry window
+ADANIENSOL,GAPL,2026-07-14,1683.8,level not touched in the entry window
+AMBUJACEM,GAPS,2026-02-19,517.25,no usable option candles for the OTM strikes
+AMBUJACEM,GAPS,2026-03-06,471.55,level not touched in the entry window
+AMBUJACEM,GAPS,2026-03-12,443.25,level not touched in the entry window
+AMBUJACEM,GAPS,2026-03-13,443.25,touched before 09:30
+AMBUJACEM,GAPS,2026-03-23,418.25,touched before 09:30
+AMBUJACEM,GAPL,2026-04-06,422.8,level not touched in the entry window
+AMBUJACEM,GAPS,2026-05-11,431.5,level not touched in the entry window
+AMBUJACEM,GAPL,2026-06-18,435.9,level not touched in the entry window
+AUBANK,GAPS,2026-02-27,950.0,level not touched in the entry window
+AUBANK,GAPS,2026-03-11,913.6,level not touched in the entry window
+AUBANK,GAPS,2026-03-12,913.6,touched before 09:30
+AUBANK,GAPL,2026-04-06,884.8,level not touched in the entry window
+AUBANK,GAPS,2026-06-11,951.45,touched before 09:30
+AUBANK,GAPL,2026-07-29,1062.0,level not touched in the entry window
+ABCAPITAL,GAPL,2026-02-09,353.0,level not touched in the entry window
+ABCAPITAL,GAPS,2026-03-13,308.0,level not touched in the entry window
+ABCAPITAL,GAPL,2026-03-25,317.9,level not touched in the entry window
+ABCAPITAL,GAPS,2026-03-30,292.25,level not touched in the entry window
+ABCAPITAL,GAPS,2026-04-02,290.1,touched before 09:30
+ABCAPITAL,GAPL,2026-04-06,308.6,level not touched in the entry window
+ABCAPITAL,GAPS,2026-05-20,348.6,no usable option candles for the OTM strikes
+ABCAPITAL,GAPS,2026-06-10,341.55,level not touched in the entry window
+BAJAJFINSV,GAPS,2026-03-06,1860.2,level not touched in the entry window
+BAJAJFINSV,GAPS,2026-03-09,1860.2,touched before 09:30
+BAJAJFINSV,GAPS,2026-04-02,1627.0,touched before 09:30
+BAJAJFINSV,GAPL,2026-04-06,1683.1,level not touched in the entry window
+BAJAJFINSV,GAPL,2026-04-07,1683.1,level not touched in the entry window
+BAJAJFINSV,GAPL,2026-04-10,1809.0,level not touched in the entry window
+BAJAJFINSV,GAPS,2026-06-10,1662.0,level not touched in the entry window
+BAJAJFINSV,GAPL,2026-07-09,1916.0,level not touched in the entry window
+APLAPOLLO,GAPS,2026-03-11,2051.6,no usable option candles for the OTM strikes
+APLAPOLLO,GAPS,2026-03-23,1922.0,touched before 09:30
+APLAPOLLO,GAPL,2026-04-08,2012.5,level not touched in the entry window
+APLAPOLLO,GAPL,2026-05-27,1908.9,level not touched in the entry window
+AMBER,GAPS,2026-03-12,7199.5,touched before 09:30
+AMBER,GAPL,2026-04-01,6805.0,no usable option candles for the OTM strikes
+AMBER,GAPS,2026-04-02,6370.5,touched before 09:30
+AMBER,GAPL,2026-04-08,6820.0,level not touched in the entry window
+AMBER,GAPL,2026-04-10,7075.0,no ATM candle at the entry
+AMBER,GAPL,2026-04-15,7290.5,no ATM candle at the entry
+AMBER,GAPL,2026-05-27,7515.0,level not touched in the entry window
+AMBER,GAPL,2026-08-05,7567.0,level not touched in the entry window
+AMBER,GAPL,2026-08-06,7567.0,level not touched in the entry window
+AMBER,GAPL,2026-08-07,7567.0,level not touched in the entry window
+ASTRAL,GAPS,2026-06-08,1490.5,level not touched in the entry window
+ASTRAL,GAPS,2026-06-10,1493.0,level not touched in the entry window
+ASTRAL,GAPS,2026-06-11,1493.0,touched before 09:30
+ASHOKLEY,GAPS,2026-03-12,182.66,touched before 09:30
+ASHOKLEY,GAPS,2026-03-19,169.41,level not touched in the entry window
+ASHOKLEY,GAPS,2026-03-23,167.89,touched before 09:30
+ASHOKLEY,GAPL,2026-03-25,172.67,level not touched in the entry window
+ASHOKLEY,GAPS,2026-03-30,160.91,touched before 09:30
+ASHOKLEY,GAPL,2026-04-20,177.89,level not touched in the entry window
+ASHOKLEY,GAPL,2026-04-21,177.89,no ATM candle at the entry
+ASHOKLEY,GAPL,2026-05-29,165.8,level not touched in the entry window
+ASHOKLEY,GAPS,2026-06-10,140.31,level not touched in the entry window
+ASHOKLEY,GAPS,2026-06-11,140.31,touched before 09:30
+ASHOKLEY,GAPL,2026-07-01,162.2,level not touched in the entry window
+ASHOKLEY,GAPL,2026-07-06,165.56,level not touched in the entry window
+ASHOKLEY,GAPS,2026-07-16,153.85,level not touched in the entry window
+ASHOKLEY,GAPS,2026-07-17,153.85,level not touched in the entry window
+ASHOKLEY,GAPS,2026-07-20,153.85,touched before 09:30
+ADANIPORTS,GAPL,2026-01-29,1421.7,level not touched in the entry window
+ADANIPORTS,GAPS,2026-03-09,1409.0,level not touched in the entry window
+ADANIPORTS,GAPS,2026-03-11,1405.0,level not touched in the entry window
+ADANIPORTS,GAPS,2026-03-12,1405.0,touched before 09:30
+ADANIPORTS,GAPS,2026-03-23,1350.5,touched before 09:30
+ADANIPORTS,GAPL,2026-04-01,1392.7,level not touched in the entry window
+ADANIPORTS,GAPS,2026-04-13,1415.2,level not touched in the entry window
+ADANIPORTS,GAPL,2026-04-15,1505.7,level not touched in the entry window
+ADANIPORTS,GAPL,2026-05-08,1762.4,level not touched in the entry window
+ADANIPORTS,GAPS,2026-06-11,1791.6,level not touched in the entry window
+ADANIPORTS,GAPL,2026-08-14,1703.4,level not touched in the entry window
+BDL,GAPL,2026-01-02,1509.8,level not touched in the entry window
+BDL,GAPL,2026-04-01,1204.2,level not touched in the entry window
+BDL,GAPL,2026-04-06,1216.0,level not touched in the entry window
+BDL,GAPS,2026-06-10,1172.0,level not touched in the entry window
+BDL,GAPS,2026-06-11,1172.0,touched before 09:30
+ANGELONE,GAPL,2026-01-14,251.74,level not touched in the entry window
+ANGELONE,GAPS,2026-01-23,251.8,level not touched in the entry window
+ANGELONE,GAPS,2026-03-06,217.52,level not touched in the entry window
+ANGELONE,GAPS,2026-03-09,217.52,touched before 09:30
+ANGELONE,GAPS,2026-03-13,209.0,touched before 09:30
+ANGELONE,GAPL,2026-04-01,243.8,level not touched in the entry window
+ANGELONE,GAPL,2026-04-21,324.4,level not touched in the entry window
+ANGELONE,GAPS,2026-06-11,323.0,level not touched in the entry window
+ANGELONE,GAPL,2026-06-18,356.15,level not touched in the entry window
+ANGELONE,GAPL,2026-07-16,349.5,level not touched in the entry window
+AXISBANK,GAPS,2026-03-11,1260.8,level not touched in the entry window
+AXISBANK,GAPS,2026-03-30,1165.0,touched before 09:30
+AXISBANK,GAPS,2026-04-02,1153.9,no usable option candles for the OTM strikes
+AXISBANK,GAPL,2026-05-27,1314.5,level not touched in the entry window
+AXISBANK,GAPS,2026-07-22,1249.1,touched before 09:30
+BANDHANBNK,GAPL,2026-01-28,152.15,level not touched in the entry window
+BANDHANBNK,GAPS,2026-03-09,172.91,touched before 09:30
+BANDHANBNK,GAPS,2026-03-23,156.97,touched before 09:30
+BANDHANBNK,GAPS,2026-03-30,145.77,touched before 09:30
+BANDHANBNK,GAPL,2026-04-06,149.4,level not touched in the entry window
+BANDHANBNK,GAPL,2026-04-08,153.23,no ATM candle at the entry
+BANDHANBNK,GAPS,2026-07-03,199.61,level not touched in the entry window
+BIOCON,GAPL,2026-03-12,398.45,level not touched in the entry window
+BIOCON,GAPL,2026-03-25,382.65,level not touched in the entry window
+BIOCON,GAPS,2026-04-02,357.3,touched before 09:30
+BIOCON,GAPL,2026-04-15,353.6,level not touched in the entry window
+BIOCON,GAPL,2026-07-16,444.5,level not touched in the entry window
+BEL,GAPL,2026-05-26,426.1,level not touched in the entry window
+BEL,GAPL,2026-06-17,412.5,level not touched in the entry window
+BOSCHLTD,GAPS,2026-02-06,35670.0,level not touched in the entry window
+BOSCHLTD,GAPS,2026-03-11,31470.0,level not touched in the entry window
+BOSCHLTD,GAPS,2026-03-12,31470.0,touched before 09:30
+BOSCHLTD,GAPS,2026-03-23,29945.0,touched before 09:30
+BOSCHLTD,GAPL,2026-07-30,41705.0,level not touched in the entry window
+BOSCHLTD,GAPL,2026-07-31,41705.0,level not touched in the entry window
+BLUESTARCO,GAPS,2026-03-30,1602.0,level not touched in the entry window
+BLUESTARCO,GAPL,2026-05-19,1677.0,level not touched in the entry window
+AUROPHARMA,GAPS,2026-04-02,1298.1,touched before 09:30
+AUROPHARMA,GAPL,2026-04-06,1359.9,level not touched in the entry window
+AUROPHARMA,GAPL,2026-04-07,1359.9,level not touched in the entry window
+AUROPHARMA,GAPL,2026-04-08,1359.9,no usable option candles for the OTM strikes
+BHEL,GAPS,2026-02-19,254.7,level not touched in the entry window
+BHEL,GAPS,2026-03-09,247.2,level not touched in the entry window
+BHEL,GAPL,2026-03-12,262.0,level not touched in the entry window
+BHEL,GAPS,2026-04-02,244.0,touched before 09:30
+BHEL,GAPS,2026-05-18,390.55,touched before 09:30
+BHEL,GAPS,2026-06-10,378.0,level not touched in the entry window
+BHARTIARTL,GAPS,2026-03-09,1847.9,touched before 09:30
+BHARTIARTL,GAPS,2026-03-23,1816.3,touched before 09:30
+BHARTIARTL,GAPS,2026-06-08,1777.4,level not touched in the entry window
+BRITANNIA,GAPL,2026-03-25,5749.5,level not touched in the entry window
+BRITANNIA,GAPL,2026-04-06,5538.0,level not touched in the entry window
+BRITANNIA,GAPL,2026-04-17,5724.0,level not touched in the entry window
+COALINDIA,GAPL,2026-04-07,464.85,level not touched in the entry window
+COALINDIA,GAPL,2026-04-08,464.85,level not touched in the entry window
+COALINDIA,GAPS,2026-05-14,454.9,level not touched in the entry window
+COALINDIA,GAPS,2026-06-10,463.95,touched before 09:30
+COALINDIA,GAPS,2026-08-05,410.15,level not touched in the entry window
+COALINDIA,GAPS,2026-08-06,410.15,level not touched in the entry window
+BAJAJ-AUTO,GAPS,2026-03-09,9516.5,touched before 09:30
+BAJAJ-AUTO,GAPL,2026-03-25,9110.0,level not touched in the entry window
+BAJAJ-AUTO,GAPS,2026-04-02,8745.0,touched before 09:30
+BAJAJ-AUTO,GAPL,2026-04-08,9170.0,no ATM candle at the entry
+BAJAJ-AUTO,GAPS,2026-04-16,9700.0,level not touched in the entry window
+BAJAJ-AUTO,GAPS,2026-04-17,9700.0,level not touched in the entry window
+BAJAJ-AUTO,GAPS,2026-04-20,9700.0,touched before 09:30
+BAJAJ-AUTO,GAPL,2026-05-20,10517.0,level not touched in the entry window
+BAJAJ-AUTO,GAPL,2026-06-19,10178.0,level not touched in the entry window
+BAJAJ-AUTO,GAPL,2026-07-06,9998.0,level not touched in the entry window
+CIPLA,GAPL,2026-05-18,1442.0,level not touched in the entry window
+CIPLA,GAPS,2026-05-22,1392.3,level not touched in the entry window
+COFORGE,GAPL,2026-01-20,1735.8,level not touched in the entry window
+COFORGE,GAPL,2026-01-22,1735.8,level not touched in the entry window
+COFORGE,GAPS,2026-02-04,1644.6,touched before 09:30
+COFORGE,GAPS,2026-02-18,1334.0,level not touched in the entry window
+COFORGE,GAPS,2026-03-09,1129.7,touched before 09:30
+COFORGE,GAPL,2026-04-01,1165.7,level not touched in the entry window
+COFORGE,GAPL,2026-04-10,1275.0,level not touched in the entry window
+COFORGE,GAPL,2026-04-15,1275.0,level not touched in the entry window
+COFORGE,GAPS,2026-06-08,1417.0,touched before 09:30
+COFORGE,GAPL,2026-08-05,1771.0,level not touched in the entry window
+CONCOR,GAPS,2026-03-09,460.45,level not touched in the entry window
+CONCOR,GAPS,2026-03-23,438.4,touched before 09:30
+CONCOR,GAPL,2026-04-01,450.55,level not touched in the entry window
+CONCOR,GAPL,2026-04-06,452.55,level not touched in the entry window
+CONCOR,GAPS,2026-05-20,499.3,touched before 09:30
+CONCOR,GAPS,2026-05-26,493.0,touched before 09:30
+BAJFINANCE,GAPL,2026-02-05,972.8,level not touched in the entry window
+BAJFINANCE,GAPS,2026-03-09,941.3,touched before 09:30
+BAJFINANCE,GAPS,2026-04-02,799.0,touched before 09:30
+BAJFINANCE,GAPL,2026-04-10,926.0,level not touched in the entry window
+BAJFINANCE,GAPS,2026-04-13,891.4,touched before 09:30
+BAJFINANCE,GAPL,2026-04-15,927.3,level not touched in the entry window
+BAJFINANCE,GAPL,2026-04-20,925.0,level not touched in the entry window
+BAJFINANCE,GAPL,2026-06-11,888.75,level not touched in the entry window
+BAJFINANCE,GAPS,2026-06-11,866.5,level not touched in the entry window
+BAJFINANCE,GAPL,2026-07-07,1040.0,level not touched in the entry window
+BAJFINANCE,GAPS,2026-07-14,994.1,level not touched in the entry window
+BSE,GAPL,2026-01-27,2726.1,level not touched in the entry window
+BSE,GAPL,2026-03-09,2782.0,level not touched in the entry window
+BSE,GAPL,2026-03-12,2883.4,level not touched in the entry window
+BSE,GAPL,2026-03-13,2883.4,level not touched in the entry window
+BSE,GAPL,2026-03-16,2883.4,level not touched in the entry window
+BSE,GAPS,2026-03-30,2688.0,level not touched in the entry window
+BSE,GAPL,2026-04-01,2899.4,level not touched in the entry window
+BSE,GAPL,2026-04-06,2899.9,level not touched in the entry window
+BSE,GAPS,2026-06-05,3875.6,no usable option candles for the OTM strikes
+CGPOWER,GAPL,2026-03-12,731.95,level not touched in the entry window
+CGPOWER,GAPL,2026-04-06,690.25,level not touched in the entry window
+CGPOWER,GAPL,2026-04-07,690.25,level not touched in the entry window
+CGPOWER,GAPL,2026-05-20,856.05,level not touched in the entry window
+CGPOWER,GAPS,2026-06-10,895.0,level not touched in the entry window
+CGPOWER,GAPS,2026-06-11,895.0,level not touched in the entry window
+CGPOWER,GAPS,2026-06-12,895.0,level not touched in the entry window
+CGPOWER,GAPL,2026-07-01,965.35,level not touched in the entry window
+CGPOWER,GAPL,2026-08-04,878.8,level not touched in the entry window
+CGPOWER,GAPS,2026-08-10,874.2,touched before 09:30
+DABUR,GAPS,2026-03-06,486.0,touched before 09:30
+DABUR,GAPS,2026-03-12,464.2,touched before 09:30
+DABUR,GAPL,2026-04-17,437.4,level not touched in the entry window
+DABUR,GAPS,2026-04-17,422.65,level not touched in the entry window
+COLPAL,GAPL,2026-02-05,2159.9,level not touched in the entry window
+COLPAL,GAPL,2026-02-09,2159.9,level not touched in the entry window
+COLPAL,GAPS,2026-04-02,1782.0,level not touched in the entry window
+COLPAL,GAPL,2026-04-10,1915.8,no ATM candle at the entry
+COLPAL,GAPL,2026-04-15,1942.1,no ATM candle at the entry
+BANKBARODA,GAPS,2026-03-06,296.7,touched before 09:30
+BANKBARODA,GAPS,2026-03-23,271.15,touched before 09:30
+BANKBARODA,GAPS,2026-03-27,265.0,touched before 09:30
+BANKBARODA,GAPS,2026-04-02,246.6,touched before 09:30
+BANKBARODA,GAPS,2026-04-30,265.61,touched before 09:30
+BANKBARODA,GAPL,2026-06-17,282.5,level not touched in the entry window
+BANKINDIA,GAPL,2026-01-28,168.4,level not touched in the entry window
+BANKINDIA,GAPL,2026-01-29,168.4,no usable option candles for the OTM strikes
+BANKINDIA,GAPS,2026-03-06,160.63,level not touched in the entry window
+BANKINDIA,GAPL,2026-03-12,156.95,level not touched in the entry window
+BANKINDIA,GAPS,2026-03-27,143.01,level not touched in the entry window
+BANKINDIA,GAPS,2026-03-30,143.01,touched before 09:30
+BANKINDIA,GAPS,2026-04-02,136.2,touched before 09:30
+BANKINDIA,GAPL,2026-04-06,144.78,level not touched in the entry window
+BANKINDIA,GAPL,2026-04-15,148.49,no ATM candle at the entry
+BANKINDIA,GAPL,2026-05-15,146.4,level not touched in the entry window
+BANKINDIA,GAPL,2026-05-27,146.5,level not touched in the entry window
+BHARATFORG,GAPL,2026-01-02,1490.9,level not touched in the entry window
+BHARATFORG,GAPL,2026-01-05,1490.9,level not touched in the entry window
+BHARATFORG,GAPL,2026-01-27,1442.4,no ATM candle at the entry
+BHARATFORG,GAPL,2026-02-18,1784.2,level not touched in the entry window
+BHARATFORG,GAPL,2026-04-10,1791.4,level not touched in the entry window
+BHARATFORG,GAPS,2026-06-10,1882.2,touched before 09:30
+BHARATFORG,GAPL,2026-06-17,2036.0,level not touched in the entry window
+CAMS,GAPL,2026-03-09,655.35,level not touched in the entry window
+CAMS,GAPS,2026-03-09,624.15,level not touched in the entry window
+CAMS,GAPS,2026-03-23,635.1,touched before 09:30
+CAMS,GAPS,2026-06-10,737.0,level not touched in the entry window
+CAMS,GAPS,2026-07-01,782.0,level not touched in the entry window
+COCHINSHIP,GAPL,2026-04-01,1352.4,level not touched in the entry window
+COCHINSHIP,GAPL,2026-06-16,1428.0,level not touched in the entry window
+COCHINSHIP,GAPS,2026-07-13,1397.6,level not touched in the entry window
+CANBK,GAPS,2026-03-06,145.52,level not touched in the entry window
+CANBK,GAPS,2026-03-09,145.52,touched before 09:30
+CANBK,GAPS,2026-03-12,136.3,touched before 09:30
+CANBK,GAPS,2026-03-23,131.9,touched before 09:30
+CANBK,GAPS,2026-03-30,129.02,touched before 09:30
+CANBK,GAPS,2026-04-02,123.0,touched before 09:30
+CANBK,GAPL,2026-04-06,129.5,level not touched in the entry window
+CANBK,GAPL,2026-05-11,138.36,level not touched in the entry window
+CANBK,GAPS,2026-07-16,125.32,level not touched in the entry window
+CANBK,GAPS,2026-07-17,125.32,touched before 09:30
+CDSL,GAPS,2026-02-19,1321.1,level not touched in the entry window
+CDSL,GAPS,2026-03-09,1188.0,touched before 09:30
+CDSL,GAPL,2026-03-10,1244.0,level not touched in the entry window
+CDSL,GAPS,2026-03-30,1130.0,level not touched in the entry window
+CHOLAFIN,GAPS,2026-02-19,1683.8,level not touched in the entry window
+CHOLAFIN,GAPS,2026-04-02,1335.0,touched before 09:30
+CHOLAFIN,GAPL,2026-05-29,1600.0,level not touched in the entry window
+CHOLAFIN,GAPS,2026-06-11,1450.0,level not touched in the entry window
+CHOLAFIN,GAPL,2026-07-31,1839.6,level not touched in the entry window
+CHOLAFIN,GAPL,2026-08-05,1913.0,level not touched in the entry window
+CHOLAFIN,GAPL,2026-08-06,1913.0,level not touched in the entry window
+CROMPTON,GAPS,2026-03-09,243.15,touched before 09:30
+CROMPTON,GAPS,2026-03-13,238.75,level not touched in the entry window
+CROMPTON,GAPL,2026-04-06,233.31,level not touched in the entry window
+CROMPTON,GAPL,2026-04-15,248.8,level not touched in the entry window
+CROMPTON,GAPS,2026-05-20,288.15,strike step unknown
+CROMPTON,GAPS,2026-05-26,287.15,level not touched in the entry window
+DMART,GAPS,2026-02-19,3842.3,level not touched in the entry window
+DMART,GAPL,2026-04-17,4509.6,level not touched in the entry window
+DMART,GAPS,2026-06-10,4035.2,level not touched in the entry window
+DMART,GAPL,2026-08-10,3988.9,level not touched in the entry window
+DRREDDY,GAPL,2026-02-11,1278.8,level not touched in the entry window
+DRREDDY,GAPL,2026-02-12,1278.8,level not touched in the entry window
+DRREDDY,GAPL,2026-02-13,1278.8,level not touched in the entry window
+DRREDDY,GAPS,2026-03-02,1266.9,touched before 09:30
+DRREDDY,GAPS,2026-03-09,1272.1,level not touched in the entry window
+DRREDDY,GAPL,2026-03-25,1307.5,level not touched in the entry window
+DRREDDY,GAPL,2026-04-28,1357.0,level not touched in the entry window
+DRREDDY,GAPL,2026-08-05,1182.0,level not touched in the entry window
+DIVISLAB,GAPL,2026-01-06,6499.5,level not touched in the entry window
+DIVISLAB,GAPS,2026-03-19,5927.0,level not touched in the entry window
+DIVISLAB,GAPS,2026-03-25,5982.0,level not touched in the entry window
+DIVISLAB,GAPS,2026-03-27,5982.0,touched before 09:30
+DIVISLAB,GAPL,2026-04-01,6092.0,no usable option candles for the OTM strikes
+DIVISLAB,GAPS,2026-08-06,8243.0,level not touched in the entry window
+DLF,GAPL,2026-01-28,625.55,level not touched in the entry window
+DLF,GAPS,2026-02-19,623.55,level not touched in the entry window
+DLF,GAPS,2026-03-09,562.75,touched before 09:30
+DLF,GAPS,2026-03-12,553.55,level not touched in the entry window
+DLF,GAPS,2026-03-13,553.55,touched before 09:30
+DLF,GAPL,2026-04-10,574.85,level not touched in the entry window
+DLF,GAPL,2026-05-25,591.9,no ATM candle at the entry
+DLF,GAPS,2026-06-11,557.5,touched before 09:30
+DLF,GAPS,2026-08-06,643.4,touched before 09:30
+GLENMARK,GAPL,2026-02-11,1979.9,level not touched in the entry window
+GLENMARK,GAPL,2026-04-10,2187.0,level not touched in the entry window
+GLENMARK,GAPL,2026-06-16,2178.0,level not touched in the entry window
+GLENMARK,GAPL,2026-06-17,2178.0,level not touched in the entry window
+GLENMARK,GAPS,2026-07-28,2182.0,level not touched in the entry window
+GLENMARK,GAPL,2026-07-29,2220.0,level not touched in the entry window
+GLENMARK,GAPL,2026-08-05,2256.4,level not touched in the entry window
+CUMMINSIND,GAPS,2026-04-02,4455.9,level not touched in the entry window
+CUMMINSIND,GAPL,2026-04-17,5154.9,level not touched in the entry window
+CUMMINSIND,GAPS,2026-06-10,5556.5,level not touched in the entry window
+CUMMINSIND,GAPS,2026-06-11,5556.5,level not touched in the entry window
+CUMMINSIND,GAPL,2026-06-17,5787.5,level not touched in the entry window
+GAIL,GAPS,2026-03-06,154.0,touched before 09:30
+GAIL,GAPL,2026-03-12,152.5,level not touched in the entry window
+GAIL,GAPS,2026-03-12,146.41,touched before 09:30
+GAIL,GAPL,2026-03-30,140.85,level not touched in the entry window
+GAIL,GAPS,2026-03-30,134.36,level not touched in the entry window
+GAIL,GAPL,2026-04-20,159.29,level not touched in the entry window
+GAIL,GAPL,2026-04-21,159.29,no ATM candle at the entry
+GAIL,GAPL,2026-05-07,167.49,level not touched in the entry window
+GAIL,GAPL,2026-05-29,170.7,level not touched in the entry window
+HAL,GAPS,2026-02-04,4207.1,touched before 09:30
+HAL,GAPS,2026-06-11,4148.8,level not touched in the entry window
+HAL,GAPS,2026-06-12,4148.8,level not touched in the entry window
+HAL,GAPL,2026-06-17,4344.0,level not touched in the entry window
+HAL,GAPL,2026-08-10,4950.0,level not touched in the entry window
+FEDERALBNK,GAPL,2026-01-28,287.2,level not touched in the entry window
+FEDERALBNK,GAPL,2026-01-29,287.2,level not touched in the entry window
+FEDERALBNK,GAPS,2026-03-09,283.15,touched before 09:30
+FEDERALBNK,GAPS,2026-03-11,268.7,level not touched in the entry window
+FEDERALBNK,GAPS,2026-03-23,262.35,touched before 09:30
+FEDERALBNK,GAPL,2026-04-06,270.1,level not touched in the entry window
+FEDERALBNK,GAPL,2026-04-10,288.8,level not touched in the entry window
+FEDERALBNK,GAPL,2026-04-17,294.9,level not touched in the entry window
+FEDERALBNK,GAPL,2026-06-02,293.9,level not touched in the entry window
+DELHIVERY,GAPS,2026-03-09,410.05,touched before 09:30
+DELHIVERY,GAPL,2026-04-20,473.0,level not touched in the entry window
+HAVELLS,GAPS,2026-03-09,1314.1,touched before 09:30
+HAVELLS,GAPL,2026-03-10,1359.3,level not touched in the entry window
+HAVELLS,GAPL,2026-04-07,1227.4,level not touched in the entry window
+HAVELLS,GAPL,2026-07-07,1200.9,level not touched in the entry window
+GODREJCP,GAPS,2026-03-12,1068.3,touched before 09:30
+GODREJCP,GAPS,2026-03-17,1025.3,level not touched in the entry window
+GODREJCP,GAPS,2026-04-02,981.3,touched before 09:30
+GODREJCP,GAPL,2026-04-06,1010.0,level not touched in the entry window
+GODREJCP,GAPS,2026-04-13,1057.35,touched before 09:30
+GODREJCP,GAPL,2026-04-15,1093.8,level not touched in the entry window
+GODREJCP,GAPL,2026-05-05,1107.8,level not touched in the entry window
+GODREJCP,GAPS,2026-05-11,1034.0,touched before 09:30
+GODFRYPHLP,GAPS,2026-03-09,1990.0,touched before 09:30
+BPCL,GAPS,2026-03-23,284.4,touched before 09:30
+BPCL,GAPS,2026-04-02,273.1,touched before 09:30
+BPCL,GAPL,2026-05-27,309.0,level not touched in the entry window
+BPCL,GAPS,2026-06-11,283.9,touched before 09:30
+BPCL,GAPL,2026-06-24,311.8,level not touched in the entry window
+BPCL,GAPL,2026-07-16,313.75,level not touched in the entry window
+BPCL,GAPS,2026-07-22,309.0,level not touched in the entry window
+FORCEMOT,GAPL,2026-01-30,19460.0,level not touched in the entry window
+FORCEMOT,GAPL,2026-02-02,19460.0,level not touched in the entry window
+FORCEMOT,GAPL,2026-02-03,19460.0,no option candles
+FORCEMOT,GAPS,2026-03-06,21200.0,touched before 09:30
+FORCEMOT,GAPL,2026-03-11,22900.0,no option candles
+FORCEMOT,GAPS,2026-03-23,20535.0,no option candles
+FORCEMOT,GAPL,2026-03-25,21825.0,no option candles
+FORCEMOT,GAPS,2026-03-30,20150.0,touched before 09:30
+FORCEMOT,GAPS,2026-04-07,20070.0,level not touched in the entry window
+FORCEMOT,GAPL,2026-05-06,20250.0,level not touched in the entry window
+FORCEMOT,GAPS,2026-06-11,17150.0,touched before 09:30
+FORCEMOT,GAPS,2026-07-13,17725.0,level not touched in the entry window
+FORCEMOT,GAPS,2026-07-14,17725.0,touched before 09:30
+GRASIM,GAPL,2026-01-29,2866.9,level not touched in the entry window
+GRASIM,GAPS,2026-03-09,2645.0,touched before 09:30
+GRASIM,GAPL,2026-04-06,2613.3,level not touched in the entry window
+GRASIM,GAPL,2026-04-15,2794.9,level not touched in the entry window
+GRASIM,GAPS,2026-04-16,2682.9,level not touched in the entry window
+GRASIM,GAPS,2026-04-17,2682.9,level not touched in the entry window
+GRASIM,GAPL,2026-06-17,3175.0,level not touched in the entry window
+HINDUNILVR,GAPS,2026-03-23,2070.1,touched before 09:30
+HINDUNILVR,GAPL,2026-03-24,2099.8,level not touched in the entry window
+HINDUNILVR,GAPL,2026-07-31,2123.0,level not touched in the entry window
+HINDUNILVR,GAPL,2026-08-03,2123.0,level not touched in the entry window
+HDFCBANK,GAPS,2026-02-02,905.0,level not touched in the entry window
+HDFCBANK,GAPS,2026-03-09,848.0,touched before 09:30
+HDFCBANK,GAPS,2026-03-12,821.5,touched before 09:30
+HDFCBANK,GAPS,2026-03-19,812.0,touched before 09:30
+HDFCBANK,GAPS,2026-03-30,741.05,touched before 09:30
+HDFCBANK,GAPS,2026-04-02,726.65,touched before 09:30
+HDFCBANK,GAPL,2026-04-15,817.8,level not touched in the entry window
+HDFCBANK,GAPS,2026-04-17,787.35,level not touched in the entry window
+HDFCBANK,GAPS,2026-04-20,787.35,level not touched in the entry window
+HDFCBANK,GAPL,2026-04-21,814.8,level not touched in the entry window
+HDFCBANK,GAPS,2026-05-05,762.25,level not touched in the entry window
+HDFCBANK,GAPL,2026-06-24,789.9,level not touched in the entry window
+GMRAIRPORT,GAPS,2026-03-09,92.5,touched before 09:30
+GMRAIRPORT,GAPL,2026-04-06,90.85,level not touched in the entry window
+GMRAIRPORT,GAPL,2026-04-15,96.5,no ATM candle at the entry
+GMRAIRPORT,GAPL,2026-06-04,104.14,level not touched in the entry window
+ICICIBANK,GAPS,2026-03-13,1251.1,touched before 09:30
+ICICIBANK,GAPS,2026-03-19,1248.7,level not touched in the entry window
+ICICIBANK,GAPS,2026-03-30,1218.1,touched before 09:30
+ICICIBANK,GAPS,2026-04-02,1200.4,touched before 09:30
+ICICIBANK,GAPL,2026-04-13,1333.5,level not touched in the entry window
+ICICIBANK,GAPS,2026-05-05,1259.0,touched before 09:30
+HYUNDAI,GAPS,2026-03-06,2067.4,level not touched in the entry window
+HYUNDAI,GAPS,2026-03-09,2067.4,touched before 09:30
+HYUNDAI,GAPS,2026-03-11,2009.0,no option candles
+HYUNDAI,GAPL,2026-04-10,1798.0,level not touched in the entry window
+HYUNDAI,GAPL,2026-05-06,1862.8,level not touched in the entry window
+HYUNDAI,GAPL,2026-05-07,1862.8,level not touched in the entry window
+HYUNDAI,GAPL,2026-05-08,1862.8,level not touched in the entry window
+HYUNDAI,GAPS,2026-06-11,1869.0,touched before 09:30
+HYUNDAI,GAPL,2026-08-24,2233.7,level not touched in the entry window
+DIXON,GAPS,2026-02-18,11250.0,level not touched in the entry window
+DIXON,GAPS,2026-03-09,9770.0,touched before 09:30
+DIXON,GAPS,2026-03-23,10160.0,touched before 09:30
+DIXON,GAPL,2026-03-25,10495.0,level not touched in the entry window
+DIXON,GAPS,2026-03-30,9800.0,touched before 09:30
+DIXON,GAPL,2026-05-15,11232.0,level not touched in the entry window
+DIXON,GAPL,2026-05-27,11888.0,level not touched in the entry window
+DIXON,GAPL,2026-07-13,13600.0,level not touched in the entry window
+DIXON,GAPL,2026-07-20,14685.0,level not touched in the entry window
+IEX,GAPS,2026-03-09,117.84,not in the Dhan stock-option list
+IEX,GAPS,2026-03-23,117.69,not in the Dhan stock-option list
+IEX,GAPL,2026-03-25,121.8,not in the Dhan stock-option list
+IEX,GAPS,2026-03-30,114.72,not in the Dhan stock-option list
+IEX,GAPL,2026-04-06,121.0,not in the Dhan stock-option list
+IEX,GAPS,2026-04-20,126.52,not in the Dhan stock-option list
+IEX,GAPS,2026-04-24,124.2,not in the Dhan stock-option list
+ICICIGI,GAPL,2026-02-09,1890.0,level not touched in the entry window
+ICICIGI,GAPS,2026-03-09,1845.0,touched before 09:30
+ICICIGI,GAPL,2026-04-08,1754.9,no ATM candle at the entry
+ICICIGI,GAPS,2026-06-10,1731.6,level not touched in the entry window
+ICICIGI,GAPS,2026-07-16,1745.2,touched before 09:30
+GODREJPROP,GAPS,2026-03-09,1647.0,touched before 09:30
+GODREJPROP,GAPS,2026-03-13,1590.5,touched before 09:30
+GODREJPROP,GAPS,2026-03-30,1486.0,touched before 09:30
+GODREJPROP,GAPS,2026-04-02,1466.0,touched before 09:30
+GODREJPROP,GAPS,2026-06-10,1638.0,level not touched in the entry window
+FORTIS,GAPS,2026-03-23,811.75,touched before 09:30
+FORTIS,GAPL,2026-04-07,817.7,level not touched in the entry window
+FORTIS,GAPL,2026-04-29,958.0,level not touched in the entry window
+FORTIS,GAPL,2026-05-04,958.0,level not touched in the entry window
+INDHOTEL,GAPS,2026-03-17,607.05,level not touched in the entry window
+INDHOTEL,GAPS,2026-03-23,611.55,touched before 09:30
+INDHOTEL,GAPS,2026-04-02,569.0,touched before 09:30
+INDHOTEL,GAPL,2026-04-06,597.0,level not touched in the entry window
+INDHOTEL,GAPL,2026-04-10,643.5,level not touched in the entry window
+GVT&D,GAPS,2026-01-02,3067.9,level not touched in the entry window
+GVT&D,GAPS,2026-01-05,3067.9,touched before 09:30
+GVT&D,GAPL,2026-02-11,3700.0,level not touched in the entry window
+GVT&D,GAPS,2026-03-13,3680.0,no option candles
+GVT&D,GAPL,2026-03-30,3772.9,level not touched in the entry window
+GVT&D,GAPL,2026-04-20,4212.9,no option candles
+GVT&D,GAPL,2026-06-12,4966.0,level not touched in the entry window
+GVT&D,GAPS,2026-07-08,4320.0,level not touched in the entry window
+GVT&D,GAPL,2026-07-09,4649.0,level not touched in the entry window
+GVT&D,GAPL,2026-07-15,4738.8,level not touched in the entry window
+GVT&D,GAPL,2026-07-16,4738.8,level not touched in the entry window
+GVT&D,GAPL,2026-08-07,4410.0,level not touched in the entry window
+GVT&D,GAPL,2026-08-11,4410.0,level not touched in the entry window
+EICHERMOT,GAPS,2026-03-06,7571.5,level not touched in the entry window
+EICHERMOT,GAPS,2026-03-09,7571.5,touched before 09:30
+EICHERMOT,GAPS,2026-03-11,7237.0,level not touched in the entry window
+EICHERMOT,GAPS,2026-04-02,6571.5,level not touched in the entry window
+EICHERMOT,GAPS,2026-04-06,6571.5,level not touched in the entry window
+EICHERMOT,GAPS,2026-04-07,6571.5,touched before 09:30
+EICHERMOT,GAPS,2026-04-16,7037.0,level not touched in the entry window
+EICHERMOT,GAPS,2026-04-17,7037.0,level not touched in the entry window
+EICHERMOT,GAPL,2026-05-27,7432.0,level not touched in the entry window
+EICHERMOT,GAPL,2026-05-29,7432.0,no usable option candles for the OTM strikes
+EICHERMOT,GAPL,2026-08-03,7930.0,level not touched in the entry window
+ETERNAL,GAPS,2026-03-23,227.65,touched before 09:30
+ETERNAL,GAPS,2026-03-30,224.21,level not touched in the entry window
+ETERNAL,GAPL,2026-04-20,253.29,level not touched in the entry window
+ETERNAL,GAPS,2026-07-15,284.6,touched before 09:30
+ETERNAL,GAPL,2026-07-27,296.15,level not touched in the entry window
+ETERNAL,GAPS,2026-08-28,323.0,level not touched in the entry window
+IDFCFIRSTB,GAPS,2026-03-06,69.65,level not touched in the entry window
+IDFCFIRSTB,GAPS,2026-03-09,69.65,touched before 09:30
+IDFCFIRSTB,GAPS,2026-03-11,66.0,level not touched in the entry window
+IDFCFIRSTB,GAPS,2026-03-23,62.23,touched before 09:30
+IDFCFIRSTB,GAPS,2026-04-02,58.67,touched before 09:30
+IDFCFIRSTB,GAPL,2026-06-12,74.5,level not touched in the entry window
+IDFCFIRSTB,GAPL,2026-06-19,79.09,level not touched in the entry window
+IREDA,GAPL,2026-01-28,131.55,not in the Dhan stock-option list
+IREDA,GAPS,2026-03-09,112.21,not in the Dhan stock-option list
+IREDA,GAPL,2026-03-12,117.5,not in the Dhan stock-option list
+IREDA,GAPS,2026-03-12,112.07,not in the Dhan stock-option list
+IREDA,GAPL,2026-03-25,120.5,not in the Dhan stock-option list
+IREDA,GAPS,2026-03-30,110.0,not in the Dhan stock-option list
+IREDA,GAPS,2026-08-10,118.19,not in the Dhan stock-option list
+HCLTECH,GAPS,2026-02-04,1653.6,touched before 09:30
+HCLTECH,GAPS,2026-03-23,1309.2,level not touched in the entry window
+HCLTECH,GAPS,2026-04-02,1336.2,level not touched in the entry window
+HCLTECH,GAPS,2026-04-28,1198.1,no usable option candles for the OTM strikes
+HCLTECH,GAPL,2026-07-07,1159.0,level not touched in the entry window
+ITC,GAPL,2026-02-06,324.75,level not touched in the entry window
+ITC,GAPS,2026-03-12,303.6,level not touched in the entry window
+ITC,GAPL,2026-07-29,287.9,level not touched in the entry window
+HDFCLIFE,GAPS,2026-02-05,708.8,level not touched in the entry window
+HDFCLIFE,GAPS,2026-03-12,642.1,touched before 09:30
+HDFCLIFE,GAPS,2026-03-17,624.0,touched before 09:30
+HDFCLIFE,GAPL,2026-04-13,608.55,level not touched in the entry window
+HDFCLIFE,GAPL,2026-04-29,603.45,level not touched in the entry window
+HDFCLIFE,GAPL,2026-06-17,583.35,level not touched in the entry window
+HDFCLIFE,GAPL,2026-06-18,583.35,no ATM candle at the entry
+HEROMOTOCO,GAPS,2026-02-13,5546.0,level not touched in the entry window
+HEROMOTOCO,GAPS,2026-02-16,5546.0,touched before 09:30
+HEROMOTOCO,GAPS,2026-03-09,5427.5,touched before 09:30
+HEROMOTOCO,GAPS,2026-03-13,5337.5,touched before 09:30
+HEROMOTOCO,GAPS,2026-03-19,5168.0,level not touched in the entry window
+HEROMOTOCO,GAPS,2026-03-23,5151.0,touched before 09:30
+HEROMOTOCO,GAPS,2026-03-30,5051.0,touched before 09:30
+HEROMOTOCO,GAPS,2026-04-02,5037.5,touched before 09:30
+HEROMOTOCO,GAPL,2026-05-25,5039.5,no ATM candle at the entry
+HINDALCO,GAPL,2026-06-01,1154.0,level not touched in the entry window
+HINDALCO,GAPL,2026-06-02,1154.0,level not touched in the entry window
+HINDALCO,GAPS,2026-06-10,1050.8,touched before 09:30
+HINDALCO,GAPS,2026-06-30,950.2,touched before 09:30
+HINDALCO,GAPS,2026-07-09,962.9,touched before 09:30
+HINDALCO,GAPL,2026-07-14,985.6,level not touched in the entry window
+HINDALCO,GAPL,2026-08-26,1058.5,level not touched in the entry window
+JSWENERGY,GAPS,2026-03-09,464.5,level not touched in the entry window
+JSWENERGY,GAPS,2026-04-02,468.3,touched before 09:30
+JSWENERGY,GAPL,2026-04-13,506.95,level not touched in the entry window
+JSWENERGY,GAPL,2026-06-01,608.9,level not touched in the entry window
+JSWENERGY,GAPL,2026-06-17,572.0,level not touched in the entry window
+JSWENERGY,GAPL,2026-07-31,550.95,level not touched in the entry window
+INDUSTOWER,GAPS,2026-03-12,433.55,touched before 09:30
+INDUSTOWER,GAPS,2026-03-23,422.0,touched before 09:30
+INDIGO,GAPS,2026-03-09,4293.0,touched before 09:30
+INDIGO,GAPL,2026-04-01,4317.9,level not touched in the entry window
+INDIGO,GAPS,2026-04-13,4433.7,touched before 09:30
+INDIGO,GAPL,2026-04-17,4659.0,level not touched in the entry window
+INDIGO,GAPL,2026-04-20,4659.0,level not touched in the entry window
+INDIGO,GAPL,2026-05-06,4387.3,level not touched in the entry window
+INDIGO,GAPL,2026-05-08,4565.6,level not touched in the entry window
+INDIGO,GAPL,2026-05-27,4538.0,level not touched in the entry window
+INDIGO,GAPL,2026-06-18,4941.5,level not touched in the entry window
+INDIGO,GAPL,2026-07-02,5464.9,level not touched in the entry window
+INDIGO,GAPS,2026-07-14,5094.0,touched before 09:30
+INDUSINDBK,GAPS,2026-03-06,916.7,level not touched in the entry window
+INDUSINDBK,GAPS,2026-03-11,870.55,level not touched in the entry window
+INDUSINDBK,GAPS,2026-03-12,870.55,touched before 09:30
+INDUSINDBK,GAPS,2026-03-23,812.95,touched before 09:30
+INDUSINDBK,GAPS,2026-03-30,771.9,touched before 09:30
+INDUSINDBK,GAPS,2026-04-02,750.5,level not touched in the entry window
+INDUSINDBK,GAPL,2026-05-06,942.4,level not touched in the entry window
+INDUSINDBK,GAPS,2026-06-10,881.0,level not touched in the entry window
+INDUSINDBK,GAPS,2026-06-11,881.0,level not touched in the entry window
+IDEA,GAPL,2026-01-30,10.29,level not touched in the entry window
+IDEA,GAPL,2026-02-09,11.55,level not touched in the entry window
+IDEA,GAPL,2026-02-11,11.66,level not touched in the entry window
+IDEA,GAPS,2026-03-09,9.85,touched before 09:30
+IDEA,GAPS,2026-03-11,9.57,level not touched in the entry window
+IDEA,GAPS,2026-03-12,9.57,touched before 09:30
+IDEA,GAPS,2026-04-02,8.5,touched before 09:30
+IDEA,GAPL,2026-05-08,11.42,level not touched in the entry window
+IDEA,GAPL,2026-06-12,14.85,level not touched in the entry window
+HINDPETRO,GAPS,2026-03-06,400.1,level not touched in the entry window
+HINDPETRO,GAPS,2026-03-09,400.1,touched before 09:30
+HINDPETRO,GAPS,2026-03-12,370.15,touched before 09:30
+HINDPETRO,GAPS,2026-03-23,321.5,touched before 09:30
+HINDPETRO,GAPL,2026-03-25,345.35,no ATM candle at the entry
+HINDPETRO,GAPS,2026-04-02,325.0,touched before 09:30
+HINDPETRO,GAPS,2026-04-07,318.25,level not touched in the entry window
+HINDPETRO,GAPL,2026-04-10,367.65,level not touched in the entry window
+HINDPETRO,GAPL,2026-04-15,367.65,level not touched in the entry window
+HINDPETRO,GAPS,2026-06-08,378.65,touched before 09:30
+HINDPETRO,GAPS,2026-06-11,371.35,touched before 09:30
+HINDPETRO,GAPS,2026-07-22,392.7,level not touched in the entry window
+HINDPETRO,GAPS,2026-07-23,392.7,touched before 09:30
+HDFCAMC,GAPS,2026-03-06,2539.0,touched before 09:30
+HDFCAMC,GAPS,2026-03-12,2408.0,level not touched in the entry window
+HDFCAMC,GAPS,2026-03-13,2408.0,touched before 09:30
+HDFCAMC,GAPS,2026-03-30,2236.6,no usable option candles for the OTM strikes
+HDFCAMC,GAPS,2026-05-14,2623.4,no usable option candles for the OTM strikes
+HDFCAMC,GAPS,2026-05-20,2600.1,level not touched in the entry window
+HDFCAMC,GAPS,2026-06-10,2436.5,level not touched in the entry window
+JIOFIN,GAPS,2026-04-02,223.3,level not touched in the entry window
+JIOFIN,GAPL,2026-04-06,233.04,level not touched in the entry window
+JIOFIN,GAPL,2026-04-17,244.25,level not touched in the entry window
+JIOFIN,GAPL,2026-05-27,243.65,level not touched in the entry window
+JIOFIN,GAPS,2026-06-11,227.68,touched before 09:30
+INFY,GAPS,2026-03-17,1242.6,touched before 09:30
+INFY,GAPL,2026-04-20,1331.0,level not touched in the entry window
+INFY,GAPL,2026-04-21,1331.0,level not touched in the entry window
+INFY,GAPS,2026-06-23,1030.0,level not touched in the entry window
+INFY,GAPS,2026-06-29,1026.0,level not touched in the entry window
+INFY,GAPS,2026-06-30,1026.0,touched before 09:30
+INFY,GAPL,2026-07-07,1068.7,level not touched in the entry window
+INFY,GAPL,2026-08-03,1164.5,level not touched in the entry window
+INFY,GAPL,2026-08-05,1180.0,level not touched in the entry window
+INFY,GAPS,2026-08-07,1153.3,level not touched in the entry window
+INFY,GAPS,2026-08-21,1112.5,level not touched in the entry window
+INFY,GAPL,2026-08-24,1144.7,level not touched in the entry window
+INFY,GAPL,2026-08-25,1144.7,level not touched in the entry window
+INFY,GAPL,2026-08-26,1144.7,level not touched in the entry window
+IRFC,GAPL,2026-01-28,119.34,level not touched in the entry window
+IRFC,GAPS,2026-03-09,96.01,touched before 09:30
+IRFC,GAPL,2026-03-12,101.12,level not touched in the entry window
+IRFC,GAPL,2026-04-06,92.78,level not touched in the entry window
+IRFC,GAPS,2026-06-23,98.84,no usable option candles for the OTM strikes
+JSWSTEEL,GAPL,2026-02-05,1244.7,level not touched in the entry window
+JSWSTEEL,GAPL,2026-02-06,1244.7,level not touched in the entry window
+JSWSTEEL,GAPS,2026-03-09,1200.0,touched before 09:30
+JSWSTEEL,GAPS,2026-03-11,1170.2,level not touched in the entry window
+JSWSTEEL,GAPS,2026-03-12,1170.2,touched before 09:30
+JSWSTEEL,GAPL,2026-04-17,1232.0,level not touched in the entry window
+JSWSTEEL,GAPL,2026-05-07,1287.9,level not touched in the entry window
+JSWSTEEL,GAPL,2026-05-18,1306.0,level not touched in the entry window
+JSWSTEEL,GAPL,2026-05-19,1306.0,level not touched in the entry window
+JSWSTEEL,GAPS,2026-06-10,1255.0,touched before 09:30
+JSWSTEEL,GAPL,2026-06-16,1305.5,level not touched in the entry window
+KAYNES,GAPS,2026-03-09,3614.1,touched before 09:30
+KAYNES,GAPS,2026-03-12,3587.0,no usable option candles for the OTM strikes
+KAYNES,GAPS,2026-03-23,3550.2,touched before 09:30
+KAYNES,GAPL,2026-03-25,3708.0,level not touched in the entry window
+KAYNES,GAPS,2026-04-02,3410.0,touched before 09:30
+KAYNES,GAPL,2026-04-06,3674.8,level not touched in the entry window
+KAYNES,GAPL,2026-04-15,3950.0,no ATM candle at the entry
+KAYNES,GAPS,2026-06-11,3020.0,touched before 09:30
+KAYNES,GAPL,2026-06-24,3329.8,level not touched in the entry window
+KAYNES,GAPL,2026-06-25,3329.8,level not touched in the entry window
+KAYNES,GAPL,2026-07-31,3685.0,level not touched in the entry window
+IOC,GAPS,2026-03-06,169.21,level not touched in the entry window
+IOC,GAPS,2026-03-23,142.05,touched before 09:30
+IOC,GAPS,2026-03-27,137.75,touched before 09:30
+IOC,GAPS,2026-04-02,134.04,touched before 09:30
+IOC,GAPL,2026-04-08,140.0,no ATM candle at the entry
+IOC,GAPL,2026-04-10,144.3,level not touched in the entry window
+IOC,GAPL,2026-04-17,145.67,level not touched in the entry window
+IOC,GAPS,2026-05-05,141.12,touched before 09:30
+IOC,GAPL,2026-05-25,141.0,no ATM candle at the entry
+IOC,GAPL,2026-05-27,145.3,level not touched in the entry window
+IOC,GAPL,2026-05-29,145.3,no usable option candles for the OTM strikes
+IOC,GAPS,2026-06-11,135.25,touched before 09:30
+IOC,GAPL,2026-06-24,145.43,level not touched in the entry window
+IOC,GAPS,2026-07-13,136.6,level not touched in the entry window
+IOC,GAPS,2026-07-14,136.6,level not touched in the entry window
+IOC,GAPS,2026-07-23,139.77,touched before 09:30
+IOC,GAPL,2026-07-29,142.0,level not touched in the entry window
+IOC,GAPL,2026-08-05,145.2,level not touched in the entry window
+IOC,GAPL,2026-08-06,145.2,level not touched in the entry window
+INOXWIND,GAPL,2026-01-16,115.67,level not touched in the entry window
+INOXWIND,GAPL,2026-01-28,108.0,level not touched in the entry window
+INOXWIND,GAPS,2026-03-06,84.61,level not touched in the entry window
+INOXWIND,GAPS,2026-03-13,79.04,level not touched in the entry window
+INOXWIND,GAPS,2026-03-30,75.63,level not touched in the entry window
+INOXWIND,GAPL,2026-04-06,81.29,level not touched in the entry window
+INOXWIND,GAPL,2026-04-10,87.2,no usable option candles for the OTM strikes
+INOXWIND,GAPL,2026-05-08,107.84,no ATM candle at the entry
+INOXWIND,GAPL,2026-05-27,98.37,level not touched in the entry window
+INOXWIND,GAPS,2026-06-03,83.31,touched before 09:30
+INOXWIND,GAPS,2026-06-10,83.91,level not touched in the entry window
+INOXWIND,GAPL,2026-06-19,92.0,level not touched in the entry window
+INOXWIND,GAPL,2026-07-29,78.5,level not touched in the entry window
+INOXWIND,GAPS,2026-08-12,73.21,level not touched in the entry window
+INOXWIND,GAPS,2026-08-13,73.21,level not touched in the entry window
+KEI,GAPL,2026-01-29,3990.0,level not touched in the entry window
+KEI,GAPL,2026-04-07,4217.8,level not touched in the entry window
+KEI,GAPL,2026-04-10,4580.5,level not touched in the entry window
+KEI,GAPL,2026-04-15,4580.5,no ATM candle at the entry
+KEI,GAPL,2026-05-21,5247.8,level not touched in the entry window
+KEI,GAPL,2026-06-12,5308.0,level not touched in the entry window
+KEI,GAPL,2026-06-17,5520.0,level not touched in the entry window
+HINDZINC,GAPS,2026-01-30,701.6,touched before 09:30
+HINDZINC,GAPL,2026-02-11,630.5,level not touched in the entry window
+HINDZINC,GAPS,2026-02-17,591.0,touched before 09:30
+HINDZINC,GAPL,2026-03-02,621.3,level not touched in the entry window
+HINDZINC,GAPS,2026-03-06,586.0,level not touched in the entry window
+HINDZINC,GAPS,2026-03-12,566.5,level not touched in the entry window
+HINDZINC,GAPS,2026-03-23,503.65,touched before 09:30
+HINDZINC,GAPL,2026-04-07,530.95,level not touched in the entry window
+HINDZINC,GAPL,2026-04-10,568.35,level not touched in the entry window
+HINDZINC,GAPL,2026-04-22,602.95,level not touched in the entry window
+HINDZINC,GAPL,2026-04-27,607.9,level not touched in the entry window
+HINDZINC,GAPS,2026-06-10,554.0,touched before 09:30
+HINDZINC,GAPS,2026-06-30,516.85,level not touched in the entry window
+HINDZINC,GAPL,2026-07-29,541.6,level not touched in the entry window
+HINDZINC,GAPL,2026-08-07,598.5,level not touched in the entry window
+KFINTECH,GAPS,2026-03-09,899.4,touched before 09:30
+KFINTECH,GAPL,2026-03-10,937.4,level not touched in the entry window
+KFINTECH,GAPS,2026-03-23,906.9,touched before 09:30
+KFINTECH,GAPS,2026-04-07,877.45,level not touched in the entry window
+KFINTECH,GAPS,2026-04-09,881.7,level not touched in the entry window
+KFINTECH,GAPS,2026-04-13,881.7,level not touched in the entry window
+KFINTECH,GAPL,2026-04-15,924.4,level not touched in the entry window
+KFINTECH,GAPS,2026-06-10,831.15,level not touched in the entry window
+JUBLFOOD,GAPS,2026-04-02,430.5,level not touched in the entry window
+JUBLFOOD,GAPS,2026-04-07,431.0,touched before 09:30
+JUBLFOOD,GAPL,2026-04-10,443.3,level not touched in the entry window
+JUBLFOOD,GAPS,2026-05-21,449.1,touched before 09:30
+JUBLFOOD,GAPS,2026-07-13,426.7,level not touched in the entry window
+JUBLFOOD,GAPL,2026-08-10,495.3,level not touched in the entry window
+JUBLFOOD,GAPL,2026-08-24,510.9,level not touched in the entry window
+LUPIN,GAPL,2026-03-24,2337.8,level not touched in the entry window
+LUPIN,GAPS,2026-06-10,2232.2,level not touched in the entry window
+LODHA,GAPS,2026-03-06,905.1,touched before 09:30
+LODHA,GAPS,2026-04-02,672.6,touched before 09:30
+LODHA,GAPL,2026-04-21,878.45,no ATM candle at the entry
+LODHA,GAPL,2026-05-19,887.0,level not touched in the entry window
+LODHA,GAPL,2026-05-27,909.85,no ATM candle at the entry
+LODHA,GAPS,2026-06-10,865.0,level not touched in the entry window
+LODHA,GAPL,2026-07-01,972.0,level not touched in the entry window
+KALYANKJIL,GAPS,2026-03-09,387.4,touched before 09:30
+KALYANKJIL,GAPS,2026-03-12,382.05,touched before 09:30
+KALYANKJIL,GAPL,2026-05-25,353.85,no ATM candle at the entry
+KALYANKJIL,GAPL,2026-05-29,360.25,level not touched in the entry window
+KALYANKJIL,GAPS,2026-06-10,351.0,touched before 09:30
+KALYANKJIL,GAPL,2026-06-15,363.75,level not touched in the entry window
+KALYANKJIL,GAPL,2026-06-17,386.7,level not touched in the entry window
+KALYANKJIL,GAPL,2026-06-19,386.7,level not touched in the entry window
+MAHABANK,GAPS,2026-03-09,67.25,touched before 09:30
+MAHABANK,GAPS,2026-03-13,63.59,level not touched in the entry window
+MAHABANK,GAPS,2026-03-23,61.93,no option candles
+MAHABANK,GAPS,2026-03-30,61.51,touched before 09:30
+MAHABANK,GAPS,2026-04-02,61.03,level not touched in the entry window
+MAHABANK,GAPL,2026-04-06,65.5,level not touched in the entry window
+MAHABANK,GAPL,2026-04-17,72.24,no option candles
+MAHABANK,GAPL,2026-04-29,80.11,level not touched in the entry window
+MAHABANK,GAPL,2026-06-17,91.1,level not touched in the entry window
+MAHABANK,GAPL,2026-06-18,91.1,no option candles
+INDIANB,GAPS,2026-03-09,915.7,touched before 09:30
+INDIANB,GAPS,2026-03-23,853.0,touched before 09:30
+INDIANB,GAPS,2026-03-30,833.0,level not touched in the entry window
+INDIANB,GAPL,2026-05-08,871.9,level not touched in the entry window
+INDIANB,GAPS,2026-05-20,803.7,strike step unknown
+INDIANB,GAPL,2026-05-29,849.9,level not touched in the entry window
+INDIANB,GAPS,2026-07-30,814.55,level not touched in the entry window
+JINDALSTEL,GAPS,2026-03-09,1161.0,touched before 09:30
+JINDALSTEL,GAPS,2026-03-13,1132.0,level not touched in the entry window
+JINDALSTEL,GAPS,2026-03-30,1101.6,level not touched in the entry window
+JINDALSTEL,GAPL,2026-04-01,1154.0,level not touched in the entry window
+JINDALSTEL,GAPS,2026-04-02,1106.9,no usable option candles for the OTM strikes
+JINDALSTEL,GAPL,2026-04-10,1223.1,level not touched in the entry window
+JINDALSTEL,GAPS,2026-07-07,1024.2,level not touched in the entry window
+LICHSGFIN,GAPL,2026-01-28,519.0,level not touched in the entry window
+LICHSGFIN,GAPS,2026-03-06,511.15,level not touched in the entry window
+LICHSGFIN,GAPS,2026-03-12,489.75,level not touched in the entry window
+LICHSGFIN,GAPS,2026-03-13,489.75,level not touched in the entry window
+LICHSGFIN,GAPS,2026-06-10,537.5,level not touched in the entry window
+LICHSGFIN,GAPL,2026-06-16,561.25,level not touched in the entry window
+LAURUSLABS,GAPL,2026-03-24,990.9,level not touched in the entry window
+LAURUSLABS,GAPL,2026-06-16,1410.0,level not touched in the entry window
+LAURUSLABS,GAPL,2026-06-19,1414.0,level not touched in the entry window
+MARUTI,GAPS,2026-03-09,13794.0,touched before 09:30
+MARUTI,GAPS,2026-03-12,13365.0,touched before 09:30
+MARUTI,GAPS,2026-03-23,12505.0,touched before 09:30
+MARUTI,GAPL,2026-06-11,13157.0,level not touched in the entry window
+MARUTI,GAPS,2026-08-12,13811.0,level not touched in the entry window
+MARUTI,GAPS,2026-08-13,13811.0,level not touched in the entry window
+KPITTECH,GAPS,2026-03-23,655.0,touched before 09:30
+KPITTECH,GAPL,2026-03-24,679.7,no ATM candle at the entry
+KPITTECH,GAPS,2026-03-30,645.55,touched before 09:30
+KPITTECH,GAPL,2026-04-01,684.8,level not touched in the entry window
+KPITTECH,GAPL,2026-04-02,684.8,level not touched in the entry window
+KPITTECH,GAPL,2026-06-19,767.35,level not touched in the entry window
+KPITTECH,GAPS,2026-07-03,555.5,level not touched in the entry window
+KPITTECH,GAPS,2026-07-06,555.5,touched before 09:30
+KPITTECH,GAPL,2026-07-07,568.5,level not touched in the entry window
+KPITTECH,GAPL,2026-07-08,568.5,level not touched in the entry window
+MANKIND,GAPS,2026-02-06,2046.8,touched before 09:30
+MANKIND,GAPS,2026-03-06,2195.1,no usable option candles for the OTM strikes
+MANKIND,GAPL,2026-03-25,2047.4,level not touched in the entry window
+MANKIND,GAPL,2026-03-27,2047.4,level not touched in the entry window
+MANKIND,GAPL,2026-04-17,2127.1,level not touched in the entry window
+MANKIND,GAPS,2026-06-15,2350.5,level not touched in the entry window
+MANKIND,GAPS,2026-06-16,2350.5,no usable option candles for the OTM strikes
+MANKIND,GAPL,2026-06-18,2410.0,level not touched in the entry window
+M&M,GAPS,2026-03-09,3207.9,touched before 09:30
+M&M,GAPS,2026-03-11,3142.9,level not touched in the entry window
+M&M,GAPS,2026-03-12,3142.9,touched before 09:30
+M&M,GAPS,2026-03-23,3032.6,touched before 09:30
+M&M,GAPS,2026-03-30,2935.0,level not touched in the entry window
+M&M,GAPS,2026-04-02,2945.0,touched before 09:30
+M&M,GAPL,2026-04-08,3079.9,no ATM candle at the entry
+M&M,GAPL,2026-04-10,3231.0,level not touched in the entry window
+M&M,GAPS,2026-04-17,3183.1,level not touched in the entry window
+M&M,GAPS,2026-04-20,3183.1,touched before 09:30
+M&M,GAPS,2026-06-10,2948.0,level not touched in the entry window
+M&M,GAPL,2026-06-11,3015.9,level not touched in the entry window
+M&M,GAPL,2026-08-07,3485.8,level not touched in the entry window
+MAXHEALTH,GAPS,2026-06-25,1072.9,level not touched in the entry window
+LTM,GAPL,2026-01-28,6041.5,level not touched in the entry window
+LTM,GAPL,2026-01-29,6041.5,level not touched in the entry window
+LTM,GAPS,2026-02-18,4988.0,level not touched in the entry window
+LTM,GAPS,2026-02-19,4988.0,level not touched in the entry window
+LTM,GAPS,2026-02-26,4465.5,level not touched in the entry window
+LTM,GAPS,2026-02-27,4465.5,level not touched in the entry window
+LTM,GAPS,2026-04-30,4240.0,level not touched in the entry window
+LTM,GAPS,2026-06-05,3993.0,level not touched in the entry window
+LTM,GAPS,2026-06-08,3993.0,touched before 09:30
+LTM,GAPS,2026-08-20,4562.2,strike step unknown
+MARICO,GAPS,2026-03-23,734.0,touched before 09:30
+MARICO,GAPL,2026-03-25,750.0,no ATM candle at the entry
+MARICO,GAPL,2026-04-02,758.75,level not touched in the entry window
+MARICO,GAPS,2026-04-16,743.65,no usable option candles for the OTM strikes
+MARICO,GAPL,2026-04-17,764.5,level not touched in the entry window
+MARICO,GAPL,2026-04-20,764.5,level not touched in the entry window
+MARICO,GAPL,2026-04-21,764.5,level not touched in the entry window
+LICI,GAPL,2026-02-05,421.5,level not touched in the entry window
+LICI,GAPL,2026-02-06,421.5,no usable option candles for the OTM strikes
+LICI,GAPS,2026-02-13,432.52,no usable option candles for the OTM strikes
+LICI,GAPS,2026-03-06,409.0,level not touched in the entry window
+LICI,GAPS,2026-03-09,409.0,touched before 09:30
+LICI,GAPS,2026-03-12,396.6,touched before 09:30
+LICI,GAPS,2026-03-23,381.25,touched before 09:30
+LICI,GAPL,2026-03-25,389.73,level not touched in the entry window
+LICI,GAPS,2026-03-30,368.52,no usable option candles for the OTM strikes
+LICI,GAPL,2026-04-08,379.02,no ATM candle at the entry
+LICI,GAPL,2026-04-10,401.8,no ATM candle at the entry
+LICI,GAPL,2026-04-17,422.35,level not touched in the entry window
+LICI,GAPS,2026-08-06,388.8,touched before 09:30
+MAZDOCK,GAPS,2026-03-27,2185.2,no usable option candles for the OTM strikes
+MAZDOCK,GAPL,2026-04-01,2308.0,level not touched in the entry window
+MAZDOCK,GAPL,2026-04-07,2343.9,level not touched in the entry window
+MAZDOCK,GAPL,2026-04-08,2343.9,no ATM candle at the entry
+MAZDOCK,GAPS,2026-06-10,2368.1,level not touched in the entry window
+MAZDOCK,GAPS,2026-07-16,2351.1,level not touched in the entry window
+MAZDOCK,GAPS,2026-07-17,2351.1,touched before 09:30
+MANAPPURAM,GAPL,2026-01-29,299.4,level not touched in the entry window
+MANAPPURAM,GAPL,2026-04-15,270.8,no ATM candle at the entry
+MANAPPURAM,GAPL,2026-04-21,274.75,level not touched in the entry window
+MANAPPURAM,GAPL,2026-05-19,313.5,level not touched in the entry window
+MANAPPURAM,GAPS,2026-07-16,322.75,level not touched in the entry window
+MANAPPURAM,GAPS,2026-07-17,322.75,touched before 09:30
+MANAPPURAM,GAPL,2026-07-20,335.8,level not touched in the entry window
+MOTHERSON,GAPL,2026-02-02,114.55,level not touched in the entry window
+MOTHERSON,GAPS,2026-03-09,121.43,touched before 09:30
+MOTHERSON,GAPS,2026-03-13,113.0,level not touched in the entry window
+MOTHERSON,GAPL,2026-03-25,115.25,level not touched in the entry window
+MOTHERSON,GAPS,2026-04-02,104.72,touched before 09:30
+MOTHERSON,GAPL,2026-04-08,110.52,no ATM candle at the entry
+MOTHERSON,GAPL,2026-04-10,122.34,level not touched in the entry window
+MOTHERSON,GAPL,2026-04-17,124.31,level not touched in the entry window
+MOTHERSON,GAPL,2026-05-25,138.4,no ATM candle at the entry
+MOTHERSON,GAPL,2026-08-05,155.01,level not touched in the entry window
+MPHASIS,GAPL,2026-02-11,2642.8,level not touched in the entry window
+MPHASIS,GAPS,2026-02-19,2355.2,level not touched in the entry window
+MPHASIS,GAPS,2026-03-02,2210.7,touched before 09:30
+MPHASIS,GAPS,2026-03-13,2134.3,touched before 09:30
+MPHASIS,GAPS,2026-03-23,2037.6,level not touched in the entry window
+MPHASIS,GAPL,2026-03-24,2109.7,level not touched in the entry window
+MPHASIS,GAPL,2026-04-01,2154.4,level not touched in the entry window
+MPHASIS,GAPL,2026-04-15,2415.1,level not touched in the entry window
+MPHASIS,GAPL,2026-04-16,2415.1,no ATM candle at the entry
+MPHASIS,GAPS,2026-06-08,2281.0,level not touched in the entry window
+MPHASIS,GAPS,2026-06-11,2281.4,touched before 09:30
+MPHASIS,GAPL,2026-08-07,2484.0,level not touched in the entry window
+LTF,GAPL,2026-02-11,297.3,level not touched in the entry window
+LTF,GAPS,2026-03-09,265.55,touched before 09:30
+LTF,GAPS,2026-03-12,259.8,level not touched in the entry window
+LTF,GAPS,2026-03-23,255.15,touched before 09:30
+LTF,GAPL,2026-03-25,264.55,level not touched in the entry window
+LTF,GAPS,2026-04-02,238.95,touched before 09:30
+LTF,GAPL,2026-04-06,250.78,level not touched in the entry window
+LTF,GAPL,2026-04-10,278.89,level not touched in the entry window
+LTF,GAPL,2026-04-17,283.99,level not touched in the entry window
+LTF,GAPS,2026-05-14,279.25,no usable option candles for the OTM strikes
+LTF,GAPS,2026-06-10,259.8,level not touched in the entry window
+MOTILALOFS,GAPL,2026-01-28,801.25,level not touched in the entry window
+MOTILALOFS,GAPL,2026-02-03,808.8,no option candles
+MOTILALOFS,GAPS,2026-03-12,681.85,level not touched in the entry window
+MOTILALOFS,GAPS,2026-03-13,681.85,no option candles
+MOTILALOFS,GAPS,2026-03-30,614.9,level not touched in the entry window
+MOTILALOFS,GAPL,2026-04-15,782.0,level not touched in the entry window
+MOTILALOFS,GAPL,2026-04-17,798.8,level not touched in the entry window
+MOTILALOFS,GAPL,2026-08-10,881.6,level not touched in the entry window
+NESTLEIND,GAPS,2026-03-06,1240.0,touched before 09:30
+NESTLEIND,GAPL,2026-03-25,1204.0,level not touched in the entry window
+KOTAKBANK,GAPL,2026-02-06,425.0,level not touched in the entry window
+KOTAKBANK,GAPS,2026-04-02,351.65,touched before 09:30
+KOTAKBANK,GAPS,2026-05-04,372.0,touched before 09:30
+KOTAKBANK,GAPS,2026-06-08,372.2,level not touched in the entry window
+KOTAKBANK,GAPS,2026-06-29,398.0,touched before 09:30
+KOTAKBANK,GAPS,2026-07-08,380.7,touched before 09:30
+NAM-INDIA,GAPL,2026-02-09,939.0,level not touched in the entry window
+NAM-INDIA,GAPL,2026-02-10,939.0,level not touched in the entry window
+NAM-INDIA,GAPL,2026-02-11,935.95,level not touched in the entry window
+NAM-INDIA,GAPS,2026-03-09,841.0,touched before 09:30
+NAM-INDIA,GAPS,2026-03-30,805.1,level not touched in the entry window
+NAM-INDIA,GAPL,2026-04-08,873.75,no ATM candle at the entry
+NAM-INDIA,GAPL,2026-04-15,961.0,level not touched in the entry window
+NAM-INDIA,GAPL,2026-05-05,1059.85,level not touched in the entry window
+NAM-INDIA,GAPL,2026-05-27,1105.0,level not touched in the entry window
+MCX,GAPL,2026-01-06,2278.0,level not touched in the entry window
+MCX,GAPL,2026-01-27,2411.0,level not touched in the entry window
+MCX,GAPL,2026-02-25,2450.0,level not touched in the entry window
+MCX,GAPL,2026-04-01,2497.7,level not touched in the entry window
+MCX,GAPL,2026-04-06,2508.0,level not touched in the entry window
+MCX,GAPL,2026-04-20,2903.0,level not touched in the entry window
+MCX,GAPS,2026-05-21,3306.2,level not touched in the entry window
+MCX,GAPS,2026-06-11,2707.0,level not touched in the entry window
+MCX,GAPL,2026-06-17,2909.0,no ATM candle at the entry
+MCX,GAPL,2026-08-14,2987.9,level not touched in the entry window
+MCX,GAPL,2026-08-17,2987.9,level not touched in the entry window
+MCX,GAPL,2026-08-18,2987.9,level not touched in the entry window
+OIL,GAPS,2026-05-29,481.0,touched before 09:30
+OIL,GAPS,2026-06-12,422.55,touched before 09:30
+OIL,GAPL,2026-07-20,442.3,no ATM candle at the entry
+OIL,GAPS,2026-07-29,438.1,level not touched in the entry window
+NAUKRI,GAPS,2026-02-18,1116.6,no ATM candle at the entry
+NAUKRI,GAPS,2026-03-05,992.2,level not touched in the entry window
+NAUKRI,GAPS,2026-03-23,965.6,touched before 09:30
+NAUKRI,GAPL,2026-06-23,1027.0,level not touched in the entry window
+NAUKRI,GAPL,2026-06-25,1024.8,level not touched in the entry window
+NAUKRI,GAPL,2026-07-01,997.5,level not touched in the entry window
+NAUKRI,GAPL,2026-07-07,1055.1,level not touched in the entry window
+NAUKRI,GAPL,2026-08-03,1268.9,level not touched in the entry window
+NBCC,GAPL,2026-01-28,100.18,level not touched in the entry window
+NBCC,GAPL,2026-01-30,99.8,level not touched in the entry window
+NBCC,GAPS,2026-03-06,85.0,level not touched in the entry window
+NBCC,GAPS,2026-03-09,85.0,touched before 09:30
+NBCC,GAPL,2026-03-12,87.5,level not touched in the entry window
+NBCC,GAPS,2026-03-23,82.52,touched before 09:30
+NBCC,GAPS,2026-03-30,78.87,touched before 09:30
+NBCC,GAPL,2026-04-10,89.25,no ATM candle at the entry
+NBCC,GAPL,2026-06-04,105.75,level not touched in the entry window
+NBCC,GAPL,2026-06-05,105.75,level not touched in the entry window
+NBCC,GAPS,2026-06-10,102.76,level not touched in the entry window
+NBCC,GAPL,2026-07-31,95.5,level not touched in the entry window
+MFSL,GAPS,2026-03-06,1726.0,touched before 09:30
+MFSL,GAPS,2026-03-23,1623.3,touched before 09:30
+MFSL,GAPL,2026-04-08,1549.6,no ATM candle at the entry
+MFSL,GAPL,2026-04-17,1716.2,level not touched in the entry window
+MFSL,GAPL,2026-06-17,1645.5,level not touched in the entry window
+MFSL,GAPL,2026-08-05,1542.5,level not touched in the entry window
+MFSL,GAPL,2026-08-06,1542.5,level not touched in the entry window
+LT,GAPS,2026-03-09,3760.0,touched before 09:30
+LT,GAPS,2026-03-12,3743.0,touched before 09:30
+LT,GAPS,2026-03-23,3422.0,touched before 09:30
+LT,GAPL,2026-03-24,3524.0,level not touched in the entry window
+LT,GAPL,2026-04-01,3660.0,level not touched in the entry window
+LT,GAPS,2026-04-02,3491.1,touched before 09:30
+LT,GAPL,2026-04-20,4149.0,level not touched in the entry window
+LT,GAPL,2026-04-29,4089.5,level not touched in the entry window
+PAGEIND,GAPL,2026-08-07,40355.0,level not touched in the entry window
+PAGEIND,GAPL,2026-08-10,40355.0,level not touched in the entry window
+PAGEIND,GAPL,2026-08-24,35845.0,level not touched in the entry window
+PAGEIND,GAPL,2026-08-26,35845.0,level not touched in the entry window
+MUTHOOTFIN,GAPL,2026-03-13,3308.7,level not touched in the entry window
+MUTHOOTFIN,GAPS,2026-03-23,3272.5,touched before 09:30
+MUTHOOTFIN,GAPL,2026-04-01,3334.0,level not touched in the entry window
+MUTHOOTFIN,GAPS,2026-04-02,3140.0,level not touched in the entry window
+MUTHOOTFIN,GAPL,2026-04-06,3320.0,level not touched in the entry window
+MUTHOOTFIN,GAPS,2026-04-13,3445.0,touched before 09:30
+MUTHOOTFIN,GAPL,2026-04-22,3662.0,level not touched in the entry window
+MUTHOOTFIN,GAPS,2026-06-10,2951.0,touched before 09:30
+MUTHOOTFIN,GAPS,2026-06-23,3079.8,level not touched in the entry window
+MUTHOOTFIN,GAPS,2026-06-24,3079.8,touched before 09:30
+MUTHOOTFIN,GAPL,2026-07-29,3061.6,level not touched in the entry window
+MUTHOOTFIN,GAPL,2026-08-11,2959.4,level not touched in the entry window
+OBEROIRLTY,GAPS,2026-03-09,1429.0,level not touched in the entry window
+OBEROIRLTY,GAPL,2026-03-10,1490.0,level not touched in the entry window
+OBEROIRLTY,GAPS,2026-04-02,1408.0,level not touched in the entry window
+OBEROIRLTY,GAPS,2026-06-10,1590.0,level not touched in the entry window
+OBEROIRLTY,GAPL,2026-07-29,1854.1,level not touched in the entry window
+NHPC,GAPL,2026-01-28,77.95,level not touched in the entry window
+NHPC,GAPL,2026-02-05,80.5,level not touched in the entry window
+NHPC,GAPL,2026-02-06,80.5,level not touched in the entry window
+NHPC,GAPL,2026-02-09,80.5,level not touched in the entry window
+NHPC,GAPS,2026-02-12,76.81,level not touched in the entry window
+NHPC,GAPS,2026-04-02,73.0,level not touched in the entry window
+NHPC,GAPL,2026-04-06,76.1,level not touched in the entry window
+NHPC,GAPL,2026-04-15,78.54,no ATM candle at the entry
+NHPC,GAPS,2026-07-28,78.78,no usable option candles for the OTM strikes
+ONGC,GAPS,2026-02-18,266.0,touched before 09:30
+ONGC,GAPL,2026-02-26,280.8,level not touched in the entry window
+ONGC,GAPL,2026-03-09,288.35,no usable option candles for the OTM strikes
+PHOENIXLTD,GAPS,2026-01-23,1722.4,level not touched in the entry window
+PHOENIXLTD,GAPS,2026-03-12,1557.9,touched before 09:30
+PHOENIXLTD,GAPS,2026-03-30,1468.3,level not touched in the entry window
+PHOENIXLTD,GAPS,2026-04-01,1493.0,level not touched in the entry window
+PHOENIXLTD,GAPS,2026-04-02,1493.0,touched before 09:30
+PHOENIXLTD,GAPL,2026-04-10,1735.2,no ATM candle at the entry
+PHOENIXLTD,GAPL,2026-05-06,1842.6,level not touched in the entry window
+PHOENIXLTD,GAPS,2026-06-04,1699.3,touched before 09:30
+PHOENIXLTD,GAPL,2026-07-09,2118.0,level not touched in the entry window
+PHOENIXLTD,GAPS,2026-07-29,1978.3,touched before 09:30
+PHOENIXLTD,GAPS,2026-08-03,1877.3,level not touched in the entry window
+OFSS,GAPS,2026-02-12,7145.0,touched before 09:30
+OFSS,GAPL,2026-03-24,6675.0,level not touched in the entry window
+OFSS,GAPL,2026-03-27,6675.0,no ATM candle at the entry
+OFSS,GAPS,2026-04-02,6681.0,level not touched in the entry window
+OFSS,GAPL,2026-04-06,7062.0,level not touched in the entry window
+OFSS,GAPL,2026-05-25,9819.5,level not touched in the entry window
+NYKAA,GAPS,2026-03-09,250.0,touched before 09:30
+NYKAA,GAPS,2026-03-23,235.7,touched before 09:30
+NYKAA,GAPS,2026-03-30,232.9,strike step unknown
+NYKAA,GAPS,2026-04-02,232.05,level not touched in the entry window
+NYKAA,GAPL,2026-04-15,260.44,no ATM candle at the entry
+NYKAA,GAPL,2026-06-16,275.65,level not touched in the entry window
+NYKAA,GAPL,2026-07-14,330.95,level not touched in the entry window
+NYKAA,GAPL,2026-07-15,330.95,level not touched in the entry window
+NYKAA,GAPL,2026-07-16,330.95,level not touched in the entry window
+PFC,GAPS,2026-03-09,391.0,touched before 09:30
+PFC,GAPL,2026-03-12,414.9,level not touched in the entry window
+PFC,GAPS,2026-03-23,409.1,touched before 09:30
+PFC,GAPL,2026-05-25,441.65,level not touched in the entry window
+PFC,GAPS,2026-06-11,425.2,touched before 09:30
+PFC,GAPS,2026-07-13,402.0,touched before 09:30
+PATANJALI,GAPS,2026-03-05,496.05,level not touched in the entry window
+PATANJALI,GAPS,2026-03-06,496.05,level not touched in the entry window
+PATANJALI,GAPS,2026-03-09,496.05,touched before 09:30
+PATANJALI,GAPS,2026-03-23,472.05,touched before 09:30
+PATANJALI,GAPL,2026-07-31,360.95,level not touched in the entry window
+PATANJALI,GAPL,2026-08-03,360.95,level not touched in the entry window
+NATIONALUM,GAPL,2026-01-12,357.6,level not touched in the entry window
+NATIONALUM,GAPL,2026-01-13,357.6,level not touched in the entry window
+NATIONALUM,GAPL,2026-02-12,370.35,level not touched in the entry window
+NATIONALUM,GAPS,2026-02-23,335.2,level not touched in the entry window
+NATIONALUM,GAPL,2026-03-02,363.95,level not touched in the entry window
+NATIONALUM,GAPL,2026-06-01,437.75,level not touched in the entry window
+NATIONALUM,GAPS,2026-06-10,375.15,touched before 09:30
+NATIONALUM,GAPS,2026-06-16,368.1,touched before 09:30
+NATIONALUM,GAPS,2026-07-02,331.4,level not touched in the entry window
+NATIONALUM,GAPL,2026-08-27,405.0,level not touched in the entry window
+PIIND,GAPS,2026-02-18,3021.7,level not touched in the entry window
+PIIND,GAPS,2026-02-19,3021.7,strike step unknown
+PIIND,GAPS,2026-03-09,3033.4,touched before 09:30
+PIIND,GAPS,2026-03-11,3001.0,level not touched in the entry window
+PIIND,GAPS,2026-03-12,3001.0,touched before 09:30
+PIIND,GAPS,2026-03-23,2865.3,touched before 09:30
+PIIND,GAPL,2026-04-06,2851.0,level not touched in the entry window
+PIIND,GAPL,2026-04-07,2851.0,level not touched in the entry window
+PIIND,GAPL,2026-04-08,2851.0,no ATM candle at the entry
+PIIND,GAPS,2026-07-28,2703.3,level not touched in the entry window
+PIIND,GAPS,2026-08-14,2457.0,level not touched in the entry window
+PIIND,GAPS,2026-08-17,2457.0,level not touched in the entry window
+PIIND,GAPS,2026-08-18,2457.0,level not touched in the entry window
+PAYTM,GAPS,2026-03-23,1033.5,touched before 09:30
+PAYTM,GAPL,2026-03-25,1070.0,level not touched in the entry window
+PAYTM,GAPS,2026-03-30,987.1,touched before 09:30
+PAYTM,GAPL,2026-04-10,1116.35,level not touched in the entry window
+PAYTM,GAPL,2026-05-11,1203.6,level not touched in the entry window
+PGEL,GAPL,2026-01-29,549.0,level not touched in the entry window
+PGEL,GAPS,2026-02-19,601.9,level not touched in the entry window
+PGEL,GAPS,2026-03-09,576.3,touched before 09:30
+PGEL,GAPS,2026-03-13,517.5,touched before 09:30
+PGEL,GAPS,2026-03-23,502.2,touched before 09:30
+PGEL,GAPL,2026-03-25,520.95,no ATM candle at the entry
+PGEL,GAPS,2026-03-30,481.2,touched before 09:30
+PGEL,GAPS,2026-04-02,467.0,touched before 09:30
+PGEL,GAPL,2026-04-29,570.0,level not touched in the entry window
+PGEL,GAPL,2026-05-27,479.6,level not touched in the entry window
+PGEL,GAPS,2026-06-10,467.0,level not touched in the entry window
+NTPC,GAPS,2026-03-30,369.3,level not touched in the entry window
+NTPC,GAPL,2026-06-16,357.0,level not touched in the entry window
+NTPC,GAPL,2026-06-17,357.0,level not touched in the entry window
+PETRONET,GAPL,2026-03-12,292.5,level not touched in the entry window
+PETRONET,GAPL,2026-03-30,251.25,level not touched in the entry window
+PETRONET,GAPL,2026-04-08,263.2,no ATM candle at the entry
+PETRONET,GAPL,2026-05-04,282.5,level not touched in the entry window
+PETRONET,GAPL,2026-05-05,282.5,no ATM candle at the entry
+PETRONET,GAPL,2026-07-07,278.8,level not touched in the entry window
+PNBHOUSING,GAPS,2026-03-06,774.85,level not touched in the entry window
+PNBHOUSING,GAPS,2026-03-23,782.0,touched before 09:30
+PNBHOUSING,GAPL,2026-04-10,885.45,level not touched in the entry window
+PNBHOUSING,GAPL,2026-04-29,1060.7,level not touched in the entry window
+PNBHOUSING,GAPS,2026-06-10,964.0,level not touched in the entry window
+PNBHOUSING,GAPL,2026-08-10,1167.0,level not touched in the entry window
+PNBHOUSING,GAPL,2026-08-26,1207.0,level not touched in the entry window
+PIDILITIND,GAPS,2026-03-09,1422.4,touched before 09:30
+PIDILITIND,GAPS,2026-03-13,1366.6,no usable option candles for the OTM strikes
+PIDILITIND,GAPS,2026-04-02,1277.2,touched before 09:30
+PIDILITIND,GAPS,2026-04-07,1268.7,touched before 09:30
+PIDILITIND,GAPL,2026-04-08,1326.1,no ATM candle at the entry
+PIDILITIND,GAPS,2026-04-16,1314.3,level not touched in the entry window
+NMDC,GAPS,2026-02-17,79.16,no usable option candles for the OTM strikes
+NMDC,GAPS,2026-03-23,77.5,touched before 09:30
+NMDC,GAPS,2026-06-10,89.01,touched before 09:30
+NMDC,GAPS,2026-07-13,83.19,level not touched in the entry window
+POLYCAB,GAPS,2026-03-09,8266.5,touched before 09:30
+POLYCAB,GAPS,2026-04-02,6800.0,touched before 09:30
+POLYCAB,GAPL,2026-04-07,7188.0,level not touched in the entry window
+POLYCAB,GAPS,2026-06-10,9432.5,level not touched in the entry window
+POLYCAB,GAPS,2026-06-11,9432.5,touched before 09:30
+PREMIERENE,GAPL,2026-02-09,808.95,level not touched in the entry window
+PREMIERENE,GAPS,2026-03-23,847.2,touched before 09:30
+PREMIERENE,GAPL,2026-04-10,973.95,level not touched in the entry window
+PREMIERENE,GAPL,2026-05-21,1029.6,level not touched in the entry window
+PREMIERENE,GAPL,2026-06-02,1081.2,level not touched in the entry window
+RADICO,GAPS,2026-01-02,3219.5,touched before 09:30
+RADICO,GAPS,2026-02-06,2690.0,level not touched in the entry window
+RADICO,GAPL,2026-03-25,2706.0,no option candles
+RADICO,GAPL,2026-04-06,2705.0,level not touched in the entry window
+RADICO,GAPL,2026-04-08,2705.0,no option candles
+RADICO,GAPL,2026-04-10,2775.5,level not touched in the entry window
+RADICO,GAPL,2026-06-04,3563.4,level not touched in the entry window
+RADICO,GAPL,2026-06-05,3563.4,level not touched in the entry window
+RADICO,GAPL,2026-07-08,4137.0,level not touched in the entry window
+RADICO,GAPL,2026-08-03,4454.0,level not touched in the entry window
+RECLTD,GAPL,2026-01-28,368.4,level not touched in the entry window
+RECLTD,GAPS,2026-03-09,324.2,touched before 09:30
+RECLTD,GAPL,2026-03-12,336.3,level not touched in the entry window
+RELIANCE,GAPS,2026-03-27,1391.0,touched before 09:30
+RELIANCE,GAPL,2026-04-10,1350.6,level not touched in the entry window
+RELIANCE,GAPS,2026-06-10,1259.2,level not touched in the entry window
+SBILIFE,GAPS,2026-03-06,1923.6,level not touched in the entry window
+SBILIFE,GAPS,2026-03-09,1923.6,touched before 09:30
+SBILIFE,GAPS,2026-03-30,1811.5,touched before 09:30
+SBILIFE,GAPL,2026-04-06,1845.6,level not touched in the entry window
+SBILIFE,GAPL,2026-04-07,1845.6,level not touched in the entry window
+SAIL,GAPL,2026-01-27,153.9,level not touched in the entry window
+SAIL,GAPS,2026-02-17,155.0,strike step unknown
+SAIL,GAPS,2026-03-09,152.4,touched before 09:30
+SAIL,GAPS,2026-03-13,144.8,level not touched in the entry window
+SAIL,GAPS,2026-03-23,151.0,touched before 09:30
+SAIL,GAPL,2026-03-30,152.34,level not touched in the entry window
+SAIL,GAPL,2026-04-06,158.0,level not touched in the entry window
+SAIL,GAPL,2026-04-13,169.0,level not touched in the entry window
+SAIL,GAPS,2026-06-10,182.51,touched before 09:30
+SAIL,GAPL,2026-06-15,187.45,no ATM candle at the entry
+PERSISTENT,GAPS,2026-02-16,5431.0,level not touched in the entry window
+PERSISTENT,GAPS,2026-02-18,5431.0,level not touched in the entry window
+PERSISTENT,GAPS,2026-03-02,4585.0,touched before 09:30
+PERSISTENT,GAPS,2026-03-12,4650.1,touched before 09:30
+PERSISTENT,GAPL,2026-03-16,4857.5,level not touched in the entry window
+PERSISTENT,GAPS,2026-06-29,4763.0,touched before 09:30
+PNB,GAPS,2026-03-06,120.39,level not touched in the entry window
+PNB,GAPL,2026-03-12,117.95,level not touched in the entry window
+PNB,GAPS,2026-03-13,111.71,no usable option candles for the OTM strikes
+PNB,GAPS,2026-03-23,108.55,touched before 09:30
+PNB,GAPS,2026-04-02,100.11,no usable option candles for the OTM strikes
+PNB,GAPS,2026-06-11,105.0,level not touched in the entry window
+PNB,GAPS,2026-06-12,105.0,touched before 09:30
+SUNPHARMA,GAPS,2026-03-23,1737.9,level not touched in the entry window
+SUNPHARMA,GAPS,2026-03-24,1737.9,level not touched in the entry window
+SUNPHARMA,GAPL,2026-04-17,1699.2,level not touched in the entry window
+SUNPHARMA,GAPS,2026-07-24,1925.2,level not touched in the entry window
+SUNPHARMA,GAPS,2026-07-27,1925.2,level not touched in the entry window
+POLICYBZR,GAPL,2026-02-12,1571.7,level not touched in the entry window
+POLICYBZR,GAPS,2026-04-02,1416.8,touched before 09:30
+POLICYBZR,GAPL,2026-05-08,1720.0,level not touched in the entry window
+POLICYBZR,GAPL,2026-08-10,1639.9,level not touched in the entry window
+RBLBANK,GAPS,2026-03-06,303.75,level not touched in the entry window
+RBLBANK,GAPS,2026-03-30,287.4,level not touched in the entry window
+RBLBANK,GAPL,2026-04-10,326.8,level not touched in the entry window
+RBLBANK,GAPS,2026-04-20,311.35,level not touched in the entry window
+RBLBANK,GAPL,2026-04-21,324.4,level not touched in the entry window
+RBLBANK,GAPL,2026-06-18,375.15,level not touched in the entry window
+RBLBANK,GAPL,2026-06-19,375.15,level not touched in the entry window
+SHREECEM,GAPS,2026-03-12,23520.0,touched before 09:30
+SHREECEM,GAPS,2026-03-23,23125.0,touched before 09:30
+SHREECEM,GAPS,2026-04-02,22955.0,touched before 09:30
+SHREECEM,GAPL,2026-04-06,23510.0,level not touched in the entry window
+SHREECEM,GAPL,2026-04-15,24700.0,no ATM candle at the entry
+SHREECEM,GAPL,2026-07-01,26165.0,level not touched in the entry window
+SHREECEM,GAPL,2026-07-07,26970.0,level not touched in the entry window
+SHREECEM,GAPL,2026-08-26,24700.0,no ATM candle at the entry
+SBICARD,GAPS,2026-01-16,838.1,level not touched in the entry window
+SBICARD,GAPS,2026-03-06,717.8,level not touched in the entry window
+SBICARD,GAPS,2026-03-09,717.8,touched before 09:30
+SBICARD,GAPS,2026-04-02,634.0,touched before 09:30
+SBICARD,GAPS,2026-04-30,646.1,touched before 09:30
+SBICARD,GAPS,2026-06-08,587.2,touched before 09:30
+SBICARD,GAPL,2026-07-31,663.45,level not touched in the entry window
+SUPREMEIND,GAPS,2026-03-09,3847.7,touched before 09:30
+SUPREMEIND,GAPL,2026-05-06,3728.0,level not touched in the entry window
+SUPREMEIND,GAPS,2026-06-08,3468.1,level not touched in the entry window
+SUPREMEIND,GAPL,2026-06-15,3538.4,no ATM candle at the entry
+SUPREMEIND,GAPL,2026-06-24,3599.0,level not touched in the entry window
+PRESTIGE,GAPL,2026-02-09,1600.1,level not touched in the entry window
+PRESTIGE,GAPS,2026-02-19,1482.1,level not touched in the entry window
+PRESTIGE,GAPS,2026-03-09,1308.0,touched before 09:30
+PRESTIGE,GAPS,2026-03-11,1281.0,no usable option candles for the OTM strikes
+PRESTIGE,GAPS,2026-03-27,1173.4,strike step unknown
+PRESTIGE,GAPS,2026-04-02,1115.0,touched before 09:30
+PRESTIGE,GAPL,2026-04-10,1347.0,no ATM candle at the entry
+PRESTIGE,GAPS,2026-06-08,1325.0,level not touched in the entry window
+PRESTIGE,GAPS,2026-06-10,1314.2,level not touched in the entry window
+PRESTIGE,GAPS,2026-06-11,1314.2,touched before 09:30
+PRESTIGE,GAPS,2026-08-04,1589.6,level not touched in the entry window
+POWERGRID,GAPL,2026-02-02,263.05,level not touched in the entry window
+POWERGRID,GAPL,2026-02-16,297.65,level not touched in the entry window
+POWERGRID,GAPL,2026-04-15,303.5,level not touched in the entry window
+POWERGRID,GAPS,2026-05-06,314.0,level not touched in the entry window
+POWERGRID,GAPS,2026-05-07,314.0,touched before 09:30
+POWERGRID,GAPL,2026-05-27,298.5,level not touched in the entry window
+POWERGRID,GAPL,2026-06-18,290.0,level not touched in the entry window
+POWERGRID,GAPS,2026-06-24,288.8,no usable option candles for the OTM strikes
+POWERGRID,GAPS,2026-07-28,286.4,touched before 09:30
+SUZLON,GAPS,2026-03-06,39.7,level not touched in the entry window
+SUZLON,GAPS,2026-03-09,39.7,touched before 09:30
+SUZLON,GAPS,2026-03-23,40.82,touched before 09:30
+SUZLON,GAPL,2026-04-06,41.59,level not touched in the entry window
+SUZLON,GAPL,2026-04-22,53.74,level not touched in the entry window
+SUZLON,GAPS,2026-06-10,53.82,level not touched in the entry window
+SUZLON,GAPL,2026-08-07,48.84,level not touched in the entry window
+SRF,GAPS,2026-01-27,2661.6,no usable option candles for the OTM strikes
+SRF,GAPL,2026-04-01,2581.8,level not touched in the entry window
+SRF,GAPS,2026-04-02,2425.1,touched before 09:30
+SRF,GAPS,2026-04-07,2395.3,touched before 09:30
+SRF,GAPL,2026-04-15,2506.0,level not touched in the entry window
+SWIGGY,GAPS,2026-03-27,266.95,level not touched in the entry window
+SWIGGY,GAPS,2026-04-02,258.25,touched before 09:30
+SWIGGY,GAPL,2026-04-20,282.45,level not touched in the entry window
+SWIGGY,GAPS,2026-05-11,271.55,touched before 09:30
+SWIGGY,GAPL,2026-05-19,258.3,level not touched in the entry window
+SWIGGY,GAPL,2026-07-16,284.68,level not touched in the entry window
+TECHM,GAPS,2026-02-06,799.0,level not touched in the entry window
+TECHM,GAPS,2026-03-02,667.65,touched before 09:30
+TECHM,GAPS,2026-03-05,661.1,level not touched in the entry window
+TECHM,GAPL,2026-03-24,695.5,no ATM candle at the entry
+TECHM,GAPL,2026-05-11,740.3,level not touched in the entry window
+TECHM,GAPS,2026-06-05,733.8,level not touched in the entry window
+TECHM,GAPS,2026-06-08,733.8,touched before 09:30
+TECHM,GAPL,2026-07-07,713.0,level not touched in the entry window
+SOLARINDS,GAPL,2026-01-02,12366.0,level not touched in the entry window
+SOLARINDS,GAPL,2026-01-05,12366.0,no usable option candles for the OTM strikes
+SOLARINDS,GAPS,2026-02-06,12851.0,level not touched in the entry window
+SOLARINDS,GAPL,2026-02-26,13630.0,level not touched in the entry window
+SOLARINDS,GAPL,2026-06-17,17555.0,level not touched in the entry window
+TATAPOWER,GAPS,2026-04-02,377.95,touched before 09:30
+TATAPOWER,GAPL,2026-06-17,405.4,level not touched in the entry window
+TATAPOWER,GAPL,2026-06-18,405.4,level not touched in the entry window
+TATAPOWER,GAPL,2026-06-19,405.4,level not touched in the entry window
+TATAELXSI,GAPL,2026-03-12,4380.0,level not touched in the entry window
+TATAELXSI,GAPL,2026-03-24,4280.0,no ATM candle at the entry
+TATAELXSI,GAPS,2026-03-30,4111.0,touched before 09:30
+TATAELXSI,GAPL,2026-04-21,4639.6,level not touched in the entry window
+TATAELXSI,GAPL,2026-07-07,3742.9,level not touched in the entry window
+TATAELXSI,GAPS,2026-07-17,3469.7,level not touched in the entry window
+TATAELXSI,GAPS,2026-07-20,3469.7,level not touched in the entry window
+TORNTPHARM,GAPS,2026-03-06,4285.1,level not touched in the entry window
+TORNTPHARM,GAPS,2026-03-09,4285.1,touched before 09:30
+TORNTPHARM,GAPL,2026-04-20,4235.0,level not touched in the entry window
+SIEMENS,GAPS,2026-03-09,3141.7,touched before 09:30
+SIEMENS,GAPL,2026-03-12,3333.0,level not touched in the entry window
+SIEMENS,GAPS,2026-03-23,3066.0,touched before 09:30
+SIEMENS,GAPS,2026-04-02,2923.1,touched before 09:30
+SIEMENS,GAPL,2026-05-20,3712.0,level not touched in the entry window
+RVNL,GAPL,2026-01-30,344.2,level not touched in the entry window
+RVNL,GAPS,2026-02-06,312.05,touched before 09:30
+RVNL,GAPS,2026-02-17,306.0,level not touched in the entry window
+RVNL,GAPS,2026-02-18,306.0,level not touched in the entry window
+RVNL,GAPS,2026-02-19,306.0,level not touched in the entry window
+RVNL,GAPL,2026-03-12,285.0,level not touched in the entry window
+RVNL,GAPS,2026-03-12,272.8,touched before 09:30
+RVNL,GAPS,2026-03-23,261.25,touched before 09:30
+RVNL,GAPL,2026-03-25,270.55,level not touched in the entry window
+RVNL,GAPS,2026-03-30,249.1,level not touched in the entry window
+RVNL,GAPL,2026-04-10,276.48,no ATM candle at the entry
+RVNL,GAPL,2026-04-23,311.85,level not touched in the entry window
+RVNL,GAPS,2026-06-10,227.01,level not touched in the entry window
+RVNL,GAPS,2026-06-11,227.01,touched before 09:30
+RVNL,GAPL,2026-06-22,251.38,level not touched in the entry window
+TATACONSUM,GAPL,2026-02-09,1180.9,level not touched in the entry window
+TATACONSUM,GAPS,2026-03-23,1039.4,touched before 09:30
+TATACONSUM,GAPL,2026-05-13,1279.4,level not touched in the entry window
+ULTRACEMCO,GAPS,2026-03-09,11888.0,touched before 09:30
+ULTRACEMCO,GAPS,2026-03-12,11329.0,touched before 09:30
+ULTRACEMCO,GAPS,2026-03-23,10778.0,touched before 09:30
+ULTRACEMCO,GAPS,2026-04-13,11390.0,touched before 09:30
+ULTRACEMCO,GAPL,2026-04-15,11776.0,no ATM candle at the entry
+ULTRACEMCO,GAPL,2026-05-27,11796.0,level not touched in the entry window
+ULTRACEMCO,GAPL,2026-05-29,11796.0,level not touched in the entry window
+ULTRACEMCO,GAPS,2026-06-11,10750.0,touched before 09:30
+ULTRACEMCO,GAPS,2026-06-23,11300.0,no usable option candles for the OTM strikes
+ULTRACEMCO,GAPS,2026-07-30,11690.0,level not touched in the entry window
+ULTRACEMCO,GAPS,2026-08-10,11905.0,level not touched in the entry window
+TCS,GAPS,2026-03-30,2348.0,level not touched in the entry window
+TCS,GAPS,2026-06-23,2059.9,level not touched in the entry window
+TCS,GAPL,2026-07-07,2116.6,level not touched in the entry window
+TCS,GAPL,2026-08-03,2475.5,level not touched in the entry window
+TCS,GAPL,2026-08-04,2475.5,level not touched in the entry window
+TITAN,GAPS,2026-03-11,4112.7,level not touched in the entry window
+TITAN,GAPS,2026-03-12,4112.7,touched before 09:30
+TITAN,GAPL,2026-04-01,4097.0,level not touched in the entry window
+TITAN,GAPL,2026-04-10,4505.0,level not touched in the entry window
+TITAN,GAPL,2026-04-17,4534.0,level not touched in the entry window
+TITAN,GAPS,2026-04-17,4391.1,no usable option candles for the OTM strikes
+TITAN,GAPL,2026-04-20,4534.0,no neighbouring strike (strike step unknown)
+TITAN,GAPS,2026-05-14,4047.0,level not touched in the entry window
+TITAN,GAPS,2026-05-18,4047.0,level not touched in the entry window
+POWERINDIA,GAPL,2026-01-28,17066.0,level not touched in the entry window
+POWERINDIA,GAPS,2026-03-12,24425.0,touched before 09:30
+POWERINDIA,GAPL,2026-03-25,25680.0,level not touched in the entry window
+POWERINDIA,GAPL,2026-04-17,29095.0,level not touched in the entry window
+POWERINDIA,GAPL,2026-07-14,32700.0,level not touched in the entry window
+POWERINDIA,GAPS,2026-07-17,31770.0,level not touched in the entry window
+POWERINDIA,GAPL,2026-07-29,31755.0,level not touched in the entry window
+POWERINDIA,GAPL,2026-08-04,32750.0,level not touched in the entry window
+POWERINDIA,GAPL,2026-08-07,32555.0,level not touched in the entry window
+POWERINDIA,GAPL,2026-08-14,36390.0,level not touched in the entry window
+SBIN,GAPL,2026-02-11,1150.0,no usable option candles for the OTM strikes
+SBIN,GAPS,2026-03-23,1041.0,touched before 09:30
+SBIN,GAPS,2026-04-02,975.8,level not touched in the entry window
+SBIN,GAPL,2026-04-15,1077.8,no ATM candle at the entry
+SBIN,GAPS,2026-05-13,971.1,touched before 09:30
+SBIN,GAPS,2026-05-20,933.9,level not touched in the entry window
+SBIN,GAPL,2026-06-18,1034.0,level not touched in the entry window
+TRENT,GAPS,2026-01-06,2837.2,touched before 09:30
+TRENT,GAPS,2026-01-08,2662.67,level not touched in the entry window
+TRENT,GAPS,2026-03-06,2480.67,level not touched in the entry window
+TRENT,GAPS,2026-03-12,2386.67,touched before 09:30
+TRENT,GAPS,2026-03-23,2315.07,touched before 09:30
+TRENT,GAPS,2026-03-30,2226.87,touched before 09:30
+TRENT,GAPL,2026-04-01,2354.87,no usable option candles for the OTM strikes
+TRENT,GAPL,2026-04-08,2579.67,no usable option candles for the OTM strikes
+TRENT,GAPL,2026-04-15,2666.0,level not touched in the entry window
+TRENT,GAPS,2026-06-08,2703.6,level not touched in the entry window
+TRENT,GAPS,2026-06-11,2708.5,touched before 09:30
+TRENT,GAPL,2026-06-17,2944.5,no usable option candles for the OTM strikes
+VBL,GAPS,2026-01-23,472.65,level not touched in the entry window
+VBL,GAPL,2026-02-11,459.0,level not touched in the entry window
+VBL,GAPL,2026-02-12,459.0,level not touched in the entry window
+VBL,GAPL,2026-05-27,541.4,level not touched in the entry window
+VBL,GAPL,2026-05-29,541.4,level not touched in the entry window
+UNOMINDA,GAPL,2026-02-05,1248.0,level not touched in the entry window
+UNOMINDA,GAPS,2026-03-02,1167.1,touched before 09:30
+UNOMINDA,GAPS,2026-03-17,1006.6,level not touched in the entry window
+UNOMINDA,GAPS,2026-03-23,1032.5,touched before 09:30
+UNOMINDA,GAPL,2026-03-24,1074.0,level not touched in the entry window
+UNOMINDA,GAPS,2026-03-30,1010.0,level not touched in the entry window
+UNOMINDA,GAPS,2026-04-02,1015.0,touched before 09:30
+UNOMINDA,GAPL,2026-04-20,1117.8,level not touched in the entry window
+SONACOMS,GAPS,2026-03-09,496.45,no usable option candles for the OTM strikes
+SONACOMS,GAPS,2026-03-23,493.55,touched before 09:30
+SONACOMS,GAPS,2026-03-30,480.0,touched before 09:30
+SONACOMS,GAPL,2026-04-06,507.8,level not touched in the entry window
+SONACOMS,GAPL,2026-04-10,543.45,level not touched in the entry window
+SONACOMS,GAPL,2026-04-17,591.2,level not touched in the entry window
+SONACOMS,GAPS,2026-06-10,585.4,level not touched in the entry window
+SONACOMS,GAPS,2026-06-11,585.4,touched before 09:30
+SONACOMS,GAPL,2026-06-25,626.35,level not touched in the entry window
+SONACOMS,GAPL,2026-07-23,734.2,level not touched in the entry window
+SONACOMS,GAPS,2026-07-28,705.0,level not touched in the entry window
+ZYDUSLIFE,GAPL,2026-02-25,919.75,level not touched in the entry window
+ZYDUSLIFE,GAPS,2026-03-09,889.0,touched before 09:30
+ZYDUSLIFE,GAPL,2026-07-20,1169.7,level not touched in the entry window
+TIINDIA,GAPS,2026-03-06,2741.1,no usable option candles for the OTM strikes
+TIINDIA,GAPS,2026-03-11,2566.2,no usable option candles for the OTM strikes
+TIINDIA,GAPS,2026-03-23,2476.4,touched before 09:30
+TIINDIA,GAPS,2026-04-02,2499.8,touched before 09:30
+TIINDIA,GAPL,2026-04-08,2648.0,no ATM candle at the entry
+TIINDIA,GAPL,2026-05-27,3100.0,level not touched in the entry window
+TIINDIA,GAPS,2026-06-10,3026.0,level not touched in the entry window
+TIINDIA,GAPS,2026-06-11,3026.0,touched before 09:30
+TIINDIA,GAPL,2026-08-05,2813.0,level not touched in the entry window
+TIINDIA,GAPL,2026-08-10,2830.9,level not touched in the entry window
+TIINDIA,GAPL,2026-08-11,2830.9,level not touched in the entry window
+VEDL,GAPS,2026-02-06,639.05,level not touched in the entry window
+VEDL,GAPS,2026-02-17,662.55,no usable option candles for the OTM strikes
+VEDL,GAPL,2026-03-12,723.95,no ATM candle at the entry
+VEDL,GAPS,2026-03-13,698.0,no usable option candles for the OTM strikes
+VEDL,GAPS,2026-03-23,660.4,touched before 09:30
+VEDL,GAPL,2026-03-30,673.8,no usable option candles for the OTM strikes
+VEDL,GAPL,2026-05-13,322.75,level not touched in the entry window
+VEDL,GAPL,2026-05-19,340.65,level not touched in the entry window
+VEDL,GAPL,2026-05-20,340.65,level not touched in the entry window
+VEDL,GAPS,2026-06-10,301.65,touched before 09:30
+VEDL,GAPS,2026-06-23,299.5,touched before 09:30
+VEDL,GAPS,2026-06-25,279.0,touched before 09:30
+VMM,GAPS,2026-03-06,110.5,level not touched in the entry window
+VMM,GAPS,2026-03-09,110.5,touched before 09:30
+VMM,GAPS,2026-03-12,105.6,touched before 09:30
+VMM,GAPL,2026-03-24,104.98,level not touched in the entry window
+VMM,GAPL,2026-04-15,117.34,no ATM candle at the entry
+VMM,GAPS,2026-06-08,116.82,level not touched in the entry window
+VMM,GAPS,2026-06-11,116.15,no usable option candles for the OTM strikes
+VMM,GAPL,2026-07-29,110.48,level not touched in the entry window
+UNITDSPR,GAPL,2026-01-30,1357.5,level not touched in the entry window
+UNITDSPR,GAPL,2026-02-05,1371.0,level not touched in the entry window
+UNITDSPR,GAPL,2026-02-06,1371.0,no ATM candle at the entry
+UNITDSPR,GAPS,2026-03-06,1311.2,no usable option candles for the OTM strikes
+UNITDSPR,GAPL,2026-06-24,1367.6,level not touched in the entry window
+YESBANK,GAPS,2026-03-09,19.84,touched before 09:30
+YESBANK,GAPS,2026-03-12,19.3,touched before 09:30
+YESBANK,GAPS,2026-03-19,18.19,level not touched in the entry window
+YESBANK,GAPS,2026-03-23,18.28,touched before 09:30
+YESBANK,GAPL,2026-04-06,18.1,level not touched in the entry window
+TATASTEEL,GAPS,2026-03-09,194.43,touched before 09:30
+TATASTEEL,GAPS,2026-03-23,189.37,touched before 09:30
+TATASTEEL,GAPL,2026-04-01,197.15,no usable option candles for the OTM strikes
+TATASTEEL,GAPS,2026-06-10,201.6,touched before 09:30
+TATASTEEL,GAPL,2026-06-18,200.82,level not touched in the entry window
+TATASTEEL,GAPS,2026-07-15,185.4,level not touched in the entry window
+TATASTEEL,GAPL,2026-08-05,193.5,level not touched in the entry window
+TMPV,GAPL,2026-01-29,351.75,level not touched in the entry window
+TMPV,GAPS,2026-03-12,328.65,touched before 09:30
+TMPV,GAPS,2026-03-23,307.5,touched before 09:30
+TMPV,GAPS,2026-04-02,294.3,level not touched in the entry window
+TMPV,GAPL,2026-04-17,362.1,level not touched in the entry window
+TMPV,GAPL,2026-05-19,366.95,level not touched in the entry window
+TMPV,GAPL,2026-05-21,366.95,level not touched in the entry window
+TMPV,GAPS,2026-06-17,372.35,no usable option candles for the OTM strikes
+TVSMOTOR,GAPS,2026-03-09,3645.3,touched before 09:30
+TVSMOTOR,GAPS,2026-03-11,3582.5,level not touched in the entry window
+TVSMOTOR,GAPS,2026-03-12,3582.5,touched before 09:30
+TVSMOTOR,GAPS,2026-03-23,3420.3,touched before 09:30
+TVSMOTOR,GAPS,2026-04-02,3350.0,touched before 09:30
+TVSMOTOR,GAPL,2026-04-06,3502.0,level not touched in the entry window
+TVSMOTOR,GAPL,2026-04-08,3504.1,no ATM candle at the entry
+TVSMOTOR,GAPS,2026-04-17,3711.0,level not touched in the entry window
+TVSMOTOR,GAPS,2026-04-20,3711.0,no usable option candles for the OTM strikes
+TVSMOTOR,GAPL,2026-04-21,3824.0,level not touched in the entry window
+TVSMOTOR,GAPS,2026-06-11,3301.0,touched before 09:30
+TVSMOTOR,GAPL,2026-06-12,3372.7,level not touched in the entry window
+TVSMOTOR,GAPL,2026-06-15,3372.7,no usable option candles for the OTM strikes
+TVSMOTOR,GAPL,2026-06-17,3481.7,level not touched in the entry window
+TVSMOTOR,GAPL,2026-06-18,3481.7,level not touched in the entry window
+UPL,GAPL,2026-01-16,793.7,level not touched in the entry window
+UPL,GAPL,2026-03-25,635.3,level not touched in the entry window
+UPL,GAPS,2026-03-27,599.25,level not touched in the entry window
+UNIONBANK,GAPL,2026-01-28,177.66,level not touched in the entry window
+UNIONBANK,GAPL,2026-02-12,182.1,level not touched in the entry window
+UNIONBANK,GAPS,2026-03-06,189.4,touched before 09:30
+UNIONBANK,GAPS,2026-03-12,175.5,level not touched in the entry window
+UNIONBANK,GAPS,2026-03-23,170.84,touched before 09:30
+UNIONBANK,GAPL,2026-04-10,186.88,no ATM candle at the entry
+UNIONBANK,GAPL,2026-04-20,191.46,level not touched in the entry window
+UNIONBANK,GAPS,2026-05-20,157.02,touched before 09:30
+UNIONBANK,GAPS,2026-06-11,163.45,touched before 09:30
+UNIONBANK,GAPL,2026-06-17,173.9,level not touched in the entry window
+UNIONBANK,GAPL,2026-07-20,175.09,level not touched in the entry window
+VOLTAS,GAPS,2026-03-09,1430.0,touched before 09:30
+VOLTAS,GAPS,2026-03-12,1413.0,level not touched in the entry window
+VOLTAS,GAPL,2026-05-29,1295.0,level not touched in the entry window
+VOLTAS,GAPS,2026-06-11,1266.0,level not touched in the entry window
+SHRIRAMFIN,GAPL,2026-02-09,1041.5,level not touched in the entry window
+SHRIRAMFIN,GAPL,2026-02-25,1077.5,level not touched in the entry window
+SHRIRAMFIN,GAPL,2026-03-10,1046.4,level not touched in the entry window
+SHRIRAMFIN,GAPL,2026-03-25,966.9,level not touched in the entry window
+SHRIRAMFIN,GAPS,2026-04-02,867.0,touched before 09:30
+SHRIRAMFIN,GAPL,2026-04-06,926.3,level not touched in the entry window
+SHRIRAMFIN,GAPL,2026-04-10,1035.45,level not touched in the entry window
+SHRIRAMFIN,GAPS,2026-04-13,990.45,touched before 09:30
+SHRIRAMFIN,GAPL,2026-05-27,970.5,level not touched in the entry window
+SHRIRAMFIN,GAPS,2026-06-04,900.2,level not touched in the entry window
+SHRIRAMFIN,GAPS,2026-06-10,892.1,level not touched in the entry window
+SHRIRAMFIN,GAPS,2026-06-11,892.1,touched before 09:30
+SHRIRAMFIN,GAPL,2026-07-21,1049.0,level not touched in the entry window
+SHRIRAMFIN,GAPL,2026-08-25,1140.0,level not touched in the entry window
+WIPRO,GAPS,2026-02-10,226.26,level not touched in the entry window
+WIPRO,GAPS,2026-03-06,194.51,level not touched in the entry window
+WIPRO,GAPS,2026-03-09,194.51,touched before 09:30
+WIPRO,GAPL,2026-03-24,192.3,level not touched in the entry window
+WIPRO,GAPL,2026-03-27,192.3,level not touched in the entry window
+WIPRO,GAPL,2026-04-10,209.0,level not touched in the entry window
+WIPRO,GAPL,2026-04-15,208.7,level not touched in the entry window
+WIPRO,GAPS,2026-07-17,174.49,touched before 09:30
+WIPRO,GAPS,2026-07-22,173.55,touched before 09:30
+WIPRO,GAPL,2026-08-24,182.46,level not touched in the entry window
+WAAREEENER,GAPS,2026-03-02,2570.0,level not touched in the entry window
+WAAREEENER,GAPS,2026-03-04,2570.0,level not touched in the entry window
+WAAREEENER,GAPS,2026-03-09,2573.6,touched before 09:30
+WAAREEENER,GAPS,2026-03-23,3095.0,touched before 09:30
+WAAREEENER,GAPS,2026-03-30,3015.9,touched before 09:30
+WAAREEENER,GAPS,2026-04-30,3235.9,touched before 09:30
+WAAREEENER,GAPS,2026-06-11,2991.1,touched before 09:30
