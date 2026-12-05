@@ -1,0 +1,76 @@
+name: Live GAP vs accumulation-zone filter
+
+on:
+  workflow_dispatch:
+    inputs:
+      start:
+        description: "Start date YYYY-MM-DD (blank = 3 months before end)"
+        required: false
+        default: ""
+      end:
+        description: "End date YYYY-MM-DD (blank = yesterday)"
+        required: false
+        default: ""
+      funds:
+        description: "Funds in Rs (same every day)"
+        required: false
+        default: "172000"
+      symbols:
+        description: "Blank = all F&O stocks (quick test: RELIANCE,SBIN,INFY)"
+        required: false
+        default: ""
+      zone_days:
+        description: "Minimum days in the zone"
+        required: false
+        default: "8"
+      zone_atr:
+        description: "Maximum zone height, x ATR14"
+        required: false
+        default: "2.5"
+      zone_buffer:
+        description: "Extra skip margin around the zone, x ATR14"
+        required: false
+        default: "0"
+
+permissions:
+  contents: write
+
+jobs:
+  backtest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install packages
+        run: pip install -r requirements.txt
+      - name: Offline test
+        run: python test_live_gap_accum.py
+      - name: Run
+        env:
+          DHAN_CLIENT_ID: ${{ secrets.DHAN_CLIENT_ID }}
+          DHAN_ACCESS_TOKEN: ${{ secrets.DHAN_ACCESS_TOKEN }}
+          LB_START: ${{ inputs.start }}
+          LB_END: ${{ inputs.end }}
+          LB_FUNDS: ${{ inputs.funds }}
+          LB_SYMBOLS: ${{ inputs.symbols }}
+          AZ_DAYS: ${{ inputs.zone_days }}
+          AZ_ATR: ${{ inputs.zone_atr }}
+          AZ_BUFFER_ATR: ${{ inputs.zone_buffer }}
+        run: python -u live_gap_accum_backtest.py
+      - name: Show the report
+        if: always()
+        run: |
+          if [ -f live_accum_results/REPORT.md ]; then cat live_accum_results/REPORT.md >> "$GITHUB_STEP_SUMMARY"; fi
+      - name: Save results to the repo
+        if: always()
+        run: |
+          git config user.name "livebt-bot"
+          git config user.email "livebt-bot@users.noreply.github.com"
+          git add live_accum_results || true
+          git commit -m "Live GAP accumulation-zone comparison results" || echo "nothing new to commit"
+          git pull --no-rebase -X ours --no-edit || true
+          git push || true
