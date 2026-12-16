@@ -1,0 +1,83 @@
+name: Live GAP backtest v2 (Dhan data, matches live trades)
+
+# Manual run.  Needs files live_gap_backtest_v2.py, bpb_fno_backtest.py, requirements.txt in the repo root and a FRESH DHAN_ACCESS_TOKEN secret.
+# Put your Kite tradebook BUYs in live_trades.csv (symbol,date,time,side) in the repo root to get the live-vs-backtest comparison in the report.
+# Result: a NEW folder live_bt_v2_runs/run_<date_time>/ is committed for every run (REPORT.md, trades.csv, all_setups.csv, trade_minute_prices.csv, skipped.csv, daily.csv, settings.txt, compare_live.csv).
+on:
+  workflow_dispatch:
+    inputs:
+      months:
+        description: "Length of the test in months when no start date is given"
+        required: false
+        default: "3"
+      start:
+        description: "OPTIONAL start date YYYY-MM-DD"
+        required: false
+        default: ""
+      end:
+        description: "OPTIONAL end date YYYY-MM-DD (blank = yesterday)"
+        required: false
+        default: ""
+      funds:
+        description: "Funds in Rs"
+        required: false
+        default: "180000"
+      compound:
+        description: "1 = funds grow / shrink with PnL, 0 = same funds every day"
+        required: false
+        default: "0"
+      symbols:
+        description: "Blank = all F&O stocks (quick test: RELIANCE,SBIN,INFY)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+jobs:
+  backtest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install packages
+        run: pip install -r requirements.txt
+      - name: New results folder for this run
+        run: echo "LB_OUT=live_bt_v2_runs/run_$(TZ=Asia/Kolkata date +%Y%m%d_%H%M%S)" >> "$GITHUB_ENV"
+      - name: Run
+        env:
+          DHAN_CLIENT_ID: ${{ secrets.DHAN_CLIENT_ID }}
+          DHAN_ACCESS_TOKEN: ${{ secrets.DHAN_ACCESS_TOKEN }}
+          LB_MONTHS: ${{ inputs.months }}
+          LB_START: ${{ inputs.start }}
+          LB_END: ${{ inputs.end }}
+          LB_FUNDS: ${{ inputs.funds }}
+          LB_COMPOUND: ${{ inputs.compound }}
+          LB_SYMBOLS: ${{ inputs.symbols }}
+        run: python -u live_gap_backtest_v2.py
+      - name: Show the report
+        if: always()
+        run: |
+          if [ -f "$LB_OUT/REPORT.md" ]; then cat "$LB_OUT/REPORT.md" >> "$GITHUB_STEP_SUMMARY"; fi
+      - name: Save results to the repo (own folder per run)
+        if: always()
+        run: |
+          if [ -d "$LB_OUT" ]; then
+            git config user.name "github-actions"
+            git config user.email "github-actions@users.noreply.github.com"
+            git add "$LB_OUT"
+            git commit -m "Live GAP backtest v2 results ($LB_OUT)" || echo "nothing to commit"
+            git pull --rebase origin "${GITHUB_REF_NAME}" || true
+            git push || echo "push failed"
+          fi
+      - name: Attach results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: live_bt_v2
+          path: live_bt_v2_runs/
+          if-no-files-found: ignore
